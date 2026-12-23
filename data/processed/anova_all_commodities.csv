@@ -1,0 +1,30 @@
+item,F,p_value,eta_squared,kruskal_p,p_holm,significant_after_holm
+Tea (Lipton),inf,0.0,1.0,0.0,0.0,True
+Rice Basmati (Broken),2202.73138,0.0,0.98107,0.0,0.0,True
+Rice IRRI-6/9,1266.37984,0.0,0.96544,0.0,0.0,True
+Mustard Oil,1151.92103,0.0,0.96442,0.0,0.0,True
+Curd (Dahi),1104.31511,0.0,0.96294,0.0,0.0,True
+Pulse Moong,900.2667,0.0,0.95492,0.0,0.0,True
+Fresh Milk,298.40827,0.0,0.87533,0.0,0.0,True
+Beef with Bone,252.99266,0.0,0.85617,0.0,0.0,True
+Wheat Flour,137.03211,0.0,0.76327,0.0,0.0,True
+Mutton,106.77898,0.0,0.7153,0.0,0.0,True
+Gur (Jaggery),106.28841,0.0,0.71436,0.0,0.0,True
+Bananas,78.38771,0.0,0.64843,0.0,0.0,True
+Pulse Mash,54.1461,0.0,0.56025,0.0,0.0,True
+Pulse Masoor,44.65534,0.0,0.51236,0.0,0.0,True
+Pulse Gram (Chana),41.00505,0.0,0.49105,0.0,0.0,True
+Garlic,34.3099,0.0,0.44669,0.0,0.0,True
+Powdered Milk (NIDO),29.97952,0.0,0.41363,0.0,0.0,True
+Bread (Small),20.63722,0.0,0.32686,0.0,0.0,True
+Salt Powdered,19.5378,0.0,0.31493,0.0,0.0,True
+Potatoes,13.60239,0.0,0.24246,0.0,0.0,True
+Onions,13.54301,0.0,0.24165,0.0,0.0,True
+Chicken (Live Broiler),9.6787,0.0,0.18549,0.0,0.0,True
+Cooking Oil (5L Tin),6.55665,6e-05,0.13365,0.00157,0.00044,True
+Tomatoes,4.79494,0.00109,0.10138,0.0,0.00653,True
+Vegetable Ghee (2.5kg Tin),4.58363,0.00154,0.09735,0.02157,0.00768,True
+Sugar,3.78239,0.00566,0.08172,0.0007,0.02264,True
+Vegetable Ghee (1kg Pouch),3.01889,0.01944,0.06632,0.01788,0.05833,False
+Chilli Powder,1.74874,0.14155,0.03952,0.14256,0.28309,False
+Eggs (Farm),1.13386,0.34229,0.02599,0.01079,0.34229,False

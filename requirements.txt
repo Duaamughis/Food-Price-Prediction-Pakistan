@@ -1,0 +1,14 @@
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11          # stats.tukey_hsd needs >= 1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+openpyxl>=3.1        # Excel export
+tabulate>=0.9        # Markdown tables in the report
+# Only needed to open / re-run the notebook and the tests:
+jupyter
+nbformat
+pytest

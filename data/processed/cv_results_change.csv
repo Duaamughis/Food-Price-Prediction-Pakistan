@@ -1,0 +1,12 @@
+model,params,cv_rmse,cv_rmse_std
+Linear Regression,{},60.6952,84.188
+Random Forest,"{'n_estimators': 100, 'max_depth': 6, 'min_samples_leaf': 1}",16.5692,6.2839
+Random Forest,"{'n_estimators': 100, 'max_depth': 6, 'min_samples_leaf': 5}",16.9871,6.9364
+Random Forest,"{'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 1}",16.8172,6.3493
+Random Forest,"{'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 5}",16.9942,6.8554
+KNN Regressor,"{'n_neighbors': 5, 'weights': 'uniform'}",17.783,6.1905
+KNN Regressor,"{'n_neighbors': 5, 'weights': 'distance'}",17.6544,6.2525
+KNN Regressor,"{'n_neighbors': 20, 'weights': 'uniform'}",16.7689,6.337
+KNN Regressor,"{'n_neighbors': 20, 'weights': 'distance'}",16.7581,6.3134
+KNN Regressor,"{'n_neighbors': 40, 'weights': 'uniform'}",16.3833,6.064
+KNN Regressor,"{'n_neighbors': 40, 'weights': 'distance'}",16.3914,6.0847

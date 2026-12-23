@@ -1,0 +1,6 @@
+model,type,MAE,RMSE,R2,MAPE_%,R2_change
+Linear Regression,ML model,8.34,22.9286,0.9992,2.5666,-1.1265
+Random Forest,ML model,5.2193,16.3834,0.9996,2.3923,-0.0857
+KNN Regressor,ML model,5.9838,15.8868,0.9996,2.4141,-0.0209
+Naive (last week),baseline,4.7456,15.7548,0.9996,2.173,-0.004
+3-week moving average,baseline,6.8135,19.1331,0.9994,2.8654,-0.4808

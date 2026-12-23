@@ -1,0 +1,30 @@
+item,cheapest_city,cheapest_price,dearest_city,dearest_price,gap_pkr,gap_percent
+Bananas,Quetta,126.77,Islamabad,283.74,156.97,123.83
+Beef with Bone,Peshawar,1174.4,Islamabad,1444.85,270.45,23.03
+Bread (Small),Lahore,112.57,Quetta,123.14,10.57,9.39
+Chicken (Live Broiler),Lahore,349.65,Quetta,412.01,62.36,17.83
+Chilli Powder,Peshawar,1762.86,Karachi,1831.43,68.57,3.89
+Cooking Oil (5L Tin),Karachi,593.5,Lahore,605.39,11.89,2.0
+Curd (Dahi),Quetta,222.45,Karachi,343.61,121.16,54.47
+Eggs (Farm),Lahore,279.17,Quetta,306.99,27.82,9.96
+Fresh Milk,Lahore,197.89,Peshawar,244.27,46.38,23.44
+Garlic,Lahore,358.97,Islamabad,510.61,151.64,42.24
+Gur (Jaggery),Lahore,238.39,Islamabad,269.49,31.1,13.05
+Mustard Oil,Lahore,540.6,Islamabad,675.71,135.11,24.99
+Mutton,Peshawar,2146.02,Islamabad,2632.18,486.16,22.65
+Onions,Quetta,75.66,Islamabad,124.9,49.25,65.09
+Potatoes,Quetta,47.02,Islamabad,73.54,26.52,56.4
+Powdered Milk (NIDO),Quetta,2893.04,Lahore,3000.0,106.96,3.7
+Pulse Gram (Chana),Lahore,245.59,Islamabad,299.41,53.82,21.92
+Pulse Mash,Karachi,428.7,Islamabad,506.82,78.13,18.22
+Pulse Masoor,Lahore,261.56,Islamabad,302.98,41.43,15.84
+Pulse Moong,Peshawar,367.41,Quetta,462.81,95.4,25.97
+Rice Basmati (Broken),Lahore,213.83,Quetta,291.64,77.81,36.39
+Rice IRRI-6/9,Peshawar,126.98,Islamabad,178.64,51.66,40.69
+Salt Powdered,Lahore,76.07,Karachi,87.35,11.27,14.82
+Sugar,Lahore,160.03,Quetta,173.63,13.6,8.5
+Tea (Lipton),Peshawar,2352.63,Karachi,2352.95,0.32,0.01
+Tomatoes,Quetta,88.75,Islamabad,144.65,55.9,62.99
+Vegetable Ghee (1kg Pouch),Peshawar,588.86,Islamabad,594.06,5.2,0.88
+Vegetable Ghee (2.5kg Tin),Karachi,606.79,Lahore,615.44,8.65,1.42
+Wheat Flour,Lahore,94.23,Islamabad,131.89,37.66,39.97

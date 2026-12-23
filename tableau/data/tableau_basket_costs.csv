@@ -1,0 +1,2101 @@
+date,city,item,std_unit,monthly_qty,price_std,cost
+2025-10-23,Islamabad,Wheat Flour,kg,60.0,127.32650000000001,7639.59
+2025-10-30,Islamabad,Wheat Flour,kg,60.0,127.32650000000001,7639.59
+2025-11-06,Islamabad,Wheat Flour,kg,60.0,126.05,7563.0
+2025-11-13,Islamabad,Wheat Flour,kg,60.0,123.49600000000001,7409.76
+2025-11-20,Islamabad,Wheat Flour,kg,60.0,123.49600000000001,7409.76
+2025-11-27,Islamabad,Wheat Flour,kg,60.0,121.82249999999999,7309.349999999999
+2025-12-04,Islamabad,Wheat Flour,kg,60.0,122.71900000000001,7363.14
+2025-12-11,Islamabad,Wheat Flour,kg,60.0,132.327,7939.62
+2025-12-18,Islamabad,Wheat Flour,kg,60.0,131.6065,7896.39
+2025-12-24,Islamabad,Wheat Flour,kg,60.0,128.997,7739.820000000001
+2026-01-01,Islamabad,Wheat Flour,kg,60.0,137.22,8233.2
+2026-01-08,Islamabad,Wheat Flour,kg,60.0,143.71949999999998,8623.169999999998
+2026-01-15,Islamabad,Wheat Flour,kg,60.0,146.274,8776.44
+2026-01-22,Islamabad,Wheat Flour,kg,60.0,146.274,8776.44
+2026-01-29,Islamabad,Wheat Flour,kg,60.0,152.27550000000002,9136.53
+2026-02-04,Islamabad,Wheat Flour,kg,60.0,150.108,9006.48
+2026-02-12,Islamabad,Wheat Flour,kg,60.0,144.71800000000002,8683.080000000002
+2026-02-19,Islamabad,Wheat Flour,kg,60.0,140.93699999999998,8456.22
+2026-02-26,Islamabad,Wheat Flour,kg,60.0,132.827,7969.62
+2026-03-05,Islamabad,Wheat Flour,kg,60.0,132.827,7969.62
+2026-03-11,Islamabad,Wheat Flour,kg,60.0,139.1645,8349.87
+2026-03-18,Islamabad,Wheat Flour,kg,60.0,132.8295,7969.7699999999995
+2026-03-26,Islamabad,Wheat Flour,kg,60.0,131.6645,7899.87
+2026-04-02,Islamabad,Wheat Flour,kg,60.0,128.4955,7709.73
+2026-04-09,Islamabad,Wheat Flour,kg,60.0,127.0515,7623.09
+2026-04-16,Islamabad,Wheat Flour,kg,60.0,114.49600000000001,6869.76
+2026-04-23,Islamabad,Wheat Flour,kg,60.0,113.7725,6826.349999999999
+2026-04-30,Islamabad,Wheat Flour,kg,60.0,117.21600000000001,7032.960000000001
+2026-05-07,Islamabad,Wheat Flour,kg,60.0,121.495,7289.700000000001
+2026-05-14,Islamabad,Wheat Flour,kg,60.0,128.2135,7692.81
+2026-05-21,Islamabad,Wheat Flour,kg,60.0,132.3265,7939.59
+2026-06-04,Islamabad,Wheat Flour,kg,60.0,135.163,8109.780000000001
+2026-06-11,Islamabad,Wheat Flour,kg,60.0,133.3245,7999.47
+2026-06-18,Islamabad,Wheat Flour,kg,60.0,130.442,7826.52
+2026-07-02,Islamabad,Wheat Flour,kg,60.0,138.274,8296.44
+2025-10-23,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-10-30,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-11-06,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-11-13,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-11-20,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-11-27,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-12-04,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-12-11,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-12-18,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-12-24,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-01-01,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-01-08,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-01-15,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-01-22,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-01-29,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-02-04,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-02-12,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-02-19,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-02-26,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-03-05,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-03-11,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-03-18,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-03-26,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-04-02,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-04-09,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-04-16,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-04-23,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-04-30,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-05-07,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-05-14,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-05-21,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-06-04,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-06-11,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-06-18,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2026-07-02,Islamabad,Rice Basmati (Broken),kg,6.0,274.83,1648.98
+2025-10-23,Islamabad,Chicken (Live Broiler),kg,4.0,318.45,1273.8
+2025-10-30,Islamabad,Chicken (Live Broiler),kg,4.0,330.51,1322.04
+2025-11-06,Islamabad,Chicken (Live Broiler),kg,4.0,330.07,1320.28
+2025-11-13,Islamabad,Chicken (Live Broiler),kg,4.0,403.76,1615.04
+2025-11-20,Islamabad,Chicken (Live Broiler),kg,4.0,363.56,1454.24
+2025-11-27,Islamabad,Chicken (Live Broiler),kg,4.0,373.19,1492.76
+2025-12-04,Islamabad,Chicken (Live Broiler),kg,4.0,348.54,1394.16
+2025-12-11,Islamabad,Chicken (Live Broiler),kg,4.0,365.53,1462.12
+2025-12-18,Islamabad,Chicken (Live Broiler),kg,4.0,384.87,1539.48
+2025-12-24,Islamabad,Chicken (Live Broiler),kg,4.0,416.53,1666.12
+2026-01-01,Islamabad,Chicken (Live Broiler),kg,4.0,441.95,1767.8
+2026-01-08,Islamabad,Chicken (Live Broiler),kg,4.0,450.31,1801.24
+2026-01-15,Islamabad,Chicken (Live Broiler),kg,4.0,453.59,1814.36
+2026-01-22,Islamabad,Chicken (Live Broiler),kg,4.0,378.11,1512.44
+2026-01-29,Islamabad,Chicken (Live Broiler),kg,4.0,394.06,1576.24
+2026-02-04,Islamabad,Chicken (Live Broiler),kg,4.0,387.32,1549.28
+2026-02-12,Islamabad,Chicken (Live Broiler),kg,4.0,368.1,1472.4
+2026-02-19,Islamabad,Chicken (Live Broiler),kg,4.0,380.68,1522.72
+2026-02-26,Islamabad,Chicken (Live Broiler),kg,4.0,345.69,1382.76
+2026-03-05,Islamabad,Chicken (Live Broiler),kg,4.0,361.09,1444.36
+2026-03-11,Islamabad,Chicken (Live Broiler),kg,4.0,367.31,1469.24
+2026-03-18,Islamabad,Chicken (Live Broiler),kg,4.0,408.55,1634.2
+2026-03-26,Islamabad,Chicken (Live Broiler),kg,4.0,431.94,1727.76
+2026-04-02,Islamabad,Chicken (Live Broiler),kg,4.0,448.68,1794.72
+2026-04-09,Islamabad,Chicken (Live Broiler),kg,4.0,448.16,1792.64
+2026-04-16,Islamabad,Chicken (Live Broiler),kg,4.0,401.33,1605.32
+2026-04-23,Islamabad,Chicken (Live Broiler),kg,4.0,408.12,1632.48
+2026-04-30,Islamabad,Chicken (Live Broiler),kg,4.0,385.71,1542.84
+2026-05-07,Islamabad,Chicken (Live Broiler),kg,4.0,423.53,1694.12
+2026-05-14,Islamabad,Chicken (Live Broiler),kg,4.0,401.31,1605.24
+2026-05-21,Islamabad,Chicken (Live Broiler),kg,4.0,337.5,1350.0
+2026-06-04,Islamabad,Chicken (Live Broiler),kg,4.0,323.52,1294.08
+2026-06-11,Islamabad,Chicken (Live Broiler),kg,4.0,291.45,1165.8
+2026-06-18,Islamabad,Chicken (Live Broiler),kg,4.0,318.09,1272.36
+2026-07-02,Islamabad,Chicken (Live Broiler),kg,4.0,334.04,1336.16
+2025-10-23,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-10-30,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-11-06,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-11-13,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-11-20,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-11-27,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-12-04,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-12-11,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-12-18,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2025-12-24,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-01-01,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-01-08,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-01-15,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-01-22,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-01-29,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-02-04,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-02-12,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-02-19,Islamabad,Fresh Milk,litre,30.0,235.71,7071.3
+2026-02-26,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-03-05,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-03-11,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-03-18,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-03-26,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-04-02,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-04-09,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-04-16,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-04-23,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-04-30,Islamabad,Fresh Milk,litre,30.0,238.23,7146.9
+2026-05-07,Islamabad,Fresh Milk,litre,30.0,247.4,7422.0
+2026-05-14,Islamabad,Fresh Milk,litre,30.0,247.4,7422.0
+2026-05-21,Islamabad,Fresh Milk,litre,30.0,248.21,7446.3
+2026-06-04,Islamabad,Fresh Milk,litre,30.0,249.87,7496.1
+2026-06-11,Islamabad,Fresh Milk,litre,30.0,249.87,7496.1
+2026-06-18,Islamabad,Fresh Milk,litre,30.0,249.87,7496.1
+2026-07-02,Islamabad,Fresh Milk,litre,30.0,249.87,7496.1
+2025-10-23,Islamabad,Eggs (Farm),dozen,2.0,337.49,674.98
+2025-10-30,Islamabad,Eggs (Farm),dozen,2.0,344.97,689.94
+2025-11-06,Islamabad,Eggs (Farm),dozen,2.0,352.96,705.92
+2025-11-13,Islamabad,Eggs (Farm),dozen,2.0,354.38,708.76
+2025-11-20,Islamabad,Eggs (Farm),dozen,2.0,354.38,708.76
+2025-11-27,Islamabad,Eggs (Farm),dozen,2.0,354.38,708.76
+2025-12-04,Islamabad,Eggs (Farm),dozen,2.0,357.24,714.48
+2025-12-11,Islamabad,Eggs (Farm),dozen,2.0,359.5,719.0
+2025-12-18,Islamabad,Eggs (Farm),dozen,2.0,367.24,734.48
+2025-12-24,Islamabad,Eggs (Farm),dozen,2.0,369.56,739.12
+2026-01-01,Islamabad,Eggs (Farm),dozen,2.0,341.61,683.22
+2026-01-08,Islamabad,Eggs (Farm),dozen,2.0,341.61,683.22
+2026-01-15,Islamabad,Eggs (Farm),dozen,2.0,348.27,696.54
+2026-01-22,Islamabad,Eggs (Farm),dozen,2.0,352.03,704.06
+2026-01-29,Islamabad,Eggs (Farm),dozen,2.0,352.03,704.06
+2026-02-04,Islamabad,Eggs (Farm),dozen,2.0,352.03,704.06
+2026-02-12,Islamabad,Eggs (Farm),dozen,2.0,278.64,557.28
+2026-02-19,Islamabad,Eggs (Farm),dozen,2.0,242.52,485.04
+2026-02-26,Islamabad,Eggs (Farm),dozen,2.0,240.47,480.94
+2026-03-05,Islamabad,Eggs (Farm),dozen,2.0,228.84,457.68
+2026-03-11,Islamabad,Eggs (Farm),dozen,2.0,230.37,460.74
+2026-03-18,Islamabad,Eggs (Farm),dozen,2.0,231.13,462.26
+2026-03-26,Islamabad,Eggs (Farm),dozen,2.0,236.73,473.46
+2026-04-02,Islamabad,Eggs (Farm),dozen,2.0,236.73,473.46
+2026-04-09,Islamabad,Eggs (Farm),dozen,2.0,246.73,493.46
+2026-04-16,Islamabad,Eggs (Farm),dozen,2.0,247.9,495.8
+2026-04-23,Islamabad,Eggs (Farm),dozen,2.0,250.06,500.12
+2026-04-30,Islamabad,Eggs (Farm),dozen,2.0,250.06,500.12
+2026-05-07,Islamabad,Eggs (Farm),dozen,2.0,250.06,500.12
+2026-05-14,Islamabad,Eggs (Farm),dozen,2.0,239.95,479.9
+2026-05-21,Islamabad,Eggs (Farm),dozen,2.0,240.88,481.76
+2026-06-04,Islamabad,Eggs (Farm),dozen,2.0,243.3,486.6
+2026-06-11,Islamabad,Eggs (Farm),dozen,2.0,209.88,419.76
+2026-06-18,Islamabad,Eggs (Farm),dozen,2.0,216.16,432.32
+2026-07-02,Islamabad,Eggs (Farm),dozen,2.0,234.19,468.38
+2025-10-23,Islamabad,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-10-30,Islamabad,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-06,Islamabad,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-13,Islamabad,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-20,Islamabad,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-27,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2025-12-04,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2025-12-11,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2025-12-18,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2025-12-24,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2026-01-01,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2026-01-08,Islamabad,Cooking Oil (5L Tin),litre,4.0,621.874,2487.496
+2026-01-15,Islamabad,Cooking Oil (5L Tin),litre,4.0,618.75,2475.0
+2026-01-22,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-01-29,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-04,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-12,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-19,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-26,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-05,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-11,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-18,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-26,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-02,Islamabad,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-09,Islamabad,Cooking Oil (5L Tin),litre,4.0,599.0,2396.0
+2026-04-16,Islamabad,Cooking Oil (5L Tin),litre,4.0,599.0,2396.0
+2026-04-23,Islamabad,Cooking Oil (5L Tin),litre,4.0,599.0,2396.0
+2026-04-30,Islamabad,Cooking Oil (5L Tin),litre,4.0,599.0,2396.0
+2026-05-07,Islamabad,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-05-14,Islamabad,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-05-21,Islamabad,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-04,Islamabad,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-06-11,Islamabad,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-06-18,Islamabad,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-07-02,Islamabad,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2025-10-23,Islamabad,Pulse Masoor,kg,2.0,322.99,645.98
+2025-10-30,Islamabad,Pulse Masoor,kg,2.0,322.99,645.98
+2025-11-06,Islamabad,Pulse Masoor,kg,2.0,321.23,642.46
+2025-11-13,Islamabad,Pulse Masoor,kg,2.0,321.23,642.46
+2025-11-20,Islamabad,Pulse Masoor,kg,2.0,321.23,642.46
+2025-11-27,Islamabad,Pulse Masoor,kg,2.0,321.23,642.46
+2025-12-04,Islamabad,Pulse Masoor,kg,2.0,318.76,637.52
+2025-12-11,Islamabad,Pulse Masoor,kg,2.0,318.76,637.52
+2025-12-18,Islamabad,Pulse Masoor,kg,2.0,314.62,629.24
+2025-12-24,Islamabad,Pulse Masoor,kg,2.0,312.2,624.4
+2026-01-01,Islamabad,Pulse Masoor,kg,2.0,312.2,624.4
+2026-01-08,Islamabad,Pulse Masoor,kg,2.0,312.2,624.4
+2026-01-15,Islamabad,Pulse Masoor,kg,2.0,312.2,624.4
+2026-01-22,Islamabad,Pulse Masoor,kg,2.0,301.31,602.62
+2026-01-29,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-02-04,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-02-12,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-02-19,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-02-26,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-03-05,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-03-11,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-03-18,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-03-26,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-04-02,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-04-09,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-04-16,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-04-23,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-04-30,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-05-07,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-05-14,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-05-21,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-06-04,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-06-11,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-06-18,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2026-07-02,Islamabad,Pulse Masoor,kg,2.0,293.87,587.74
+2025-10-23,Islamabad,Pulse Gram (Chana),kg,2.0,337.97,675.94
+2025-10-30,Islamabad,Pulse Gram (Chana),kg,2.0,332.95,665.9
+2025-11-06,Islamabad,Pulse Gram (Chana),kg,2.0,332.17,664.34
+2025-11-13,Islamabad,Pulse Gram (Chana),kg,2.0,311.86,623.72
+2025-11-20,Islamabad,Pulse Gram (Chana),kg,2.0,311.86,623.72
+2025-11-27,Islamabad,Pulse Gram (Chana),kg,2.0,311.86,623.72
+2025-12-04,Islamabad,Pulse Gram (Chana),kg,2.0,310.2,620.4
+2025-12-11,Islamabad,Pulse Gram (Chana),kg,2.0,310.2,620.4
+2025-12-18,Islamabad,Pulse Gram (Chana),kg,2.0,310.2,620.4
+2025-12-24,Islamabad,Pulse Gram (Chana),kg,2.0,301.89,603.78
+2026-01-01,Islamabad,Pulse Gram (Chana),kg,2.0,295.27,590.54
+2026-01-08,Islamabad,Pulse Gram (Chana),kg,2.0,295.27,590.54
+2026-01-15,Islamabad,Pulse Gram (Chana),kg,2.0,295.27,590.54
+2026-01-22,Islamabad,Pulse Gram (Chana),kg,2.0,295.27,590.54
+2026-01-29,Islamabad,Pulse Gram (Chana),kg,2.0,302.74,605.48
+2026-02-04,Islamabad,Pulse Gram (Chana),kg,2.0,302.74,605.48
+2026-02-12,Islamabad,Pulse Gram (Chana),kg,2.0,310.28,620.56
+2026-02-19,Islamabad,Pulse Gram (Chana),kg,2.0,310.28,620.56
+2026-02-26,Islamabad,Pulse Gram (Chana),kg,2.0,310.28,620.56
+2026-03-05,Islamabad,Pulse Gram (Chana),kg,2.0,310.28,620.56
+2026-03-11,Islamabad,Pulse Gram (Chana),kg,2.0,305.36,610.72
+2026-03-18,Islamabad,Pulse Gram (Chana),kg,2.0,286.84,573.68
+2026-03-26,Islamabad,Pulse Gram (Chana),kg,2.0,286.84,573.68
+2026-04-02,Islamabad,Pulse Gram (Chana),kg,2.0,286.84,573.68
+2026-04-09,Islamabad,Pulse Gram (Chana),kg,2.0,286.84,573.68
+2026-04-16,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-04-23,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-04-30,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-05-07,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-05-14,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-05-21,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-06-04,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-06-11,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-06-18,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2026-07-02,Islamabad,Pulse Gram (Chana),kg,2.0,282.78,565.56
+2025-10-23,Islamabad,Potatoes,kg,6.0,120.25,721.5
+2025-10-30,Islamabad,Potatoes,kg,6.0,120.25,721.5
+2025-11-06,Islamabad,Potatoes,kg,6.0,116.65,699.9000000000001
+2025-11-13,Islamabad,Potatoes,kg,6.0,116.65,699.9000000000001
+2025-11-20,Islamabad,Potatoes,kg,6.0,98.47,590.8199999999999
+2025-11-27,Islamabad,Potatoes,kg,6.0,98.47,590.8199999999999
+2025-12-04,Islamabad,Potatoes,kg,6.0,98.47,590.8199999999999
+2025-12-11,Islamabad,Potatoes,kg,6.0,94.51,567.0600000000001
+2025-12-18,Islamabad,Potatoes,kg,6.0,85.4,512.4000000000001
+2025-12-24,Islamabad,Potatoes,kg,6.0,79.69,478.14
+2026-01-01,Islamabad,Potatoes,kg,6.0,71.33,427.98
+2026-01-08,Islamabad,Potatoes,kg,6.0,71.33,427.98
+2026-01-15,Islamabad,Potatoes,kg,6.0,65.38,392.28
+2026-01-22,Islamabad,Potatoes,kg,6.0,63.57,381.42
+2026-01-29,Islamabad,Potatoes,kg,6.0,63.57,381.42
+2026-02-04,Islamabad,Potatoes,kg,6.0,63.57,381.42
+2026-02-12,Islamabad,Potatoes,kg,6.0,63.57,381.42
+2026-02-19,Islamabad,Potatoes,kg,6.0,60.25,361.5
+2026-02-26,Islamabad,Potatoes,kg,6.0,56.01,336.06
+2026-03-05,Islamabad,Potatoes,kg,6.0,50.9,305.4
+2026-03-11,Islamabad,Potatoes,kg,6.0,50.9,305.4
+2026-03-18,Islamabad,Potatoes,kg,6.0,50.9,305.4
+2026-03-26,Islamabad,Potatoes,kg,6.0,57.06,342.36
+2026-04-02,Islamabad,Potatoes,kg,6.0,57.06,342.36
+2026-04-09,Islamabad,Potatoes,kg,6.0,61.96,371.76
+2026-04-16,Islamabad,Potatoes,kg,6.0,52.35,314.1
+2026-04-23,Islamabad,Potatoes,kg,6.0,55.22,331.32
+2026-04-30,Islamabad,Potatoes,kg,6.0,52.37,314.21999999999997
+2026-05-07,Islamabad,Potatoes,kg,6.0,52.37,314.21999999999997
+2026-05-14,Islamabad,Potatoes,kg,6.0,53.35,320.1
+2026-05-21,Islamabad,Potatoes,kg,6.0,53.35,320.1
+2026-06-04,Islamabad,Potatoes,kg,6.0,79.69,478.14
+2026-06-11,Islamabad,Potatoes,kg,6.0,79.69,478.14
+2026-06-18,Islamabad,Potatoes,kg,6.0,79.69,478.14
+2026-07-02,Islamabad,Potatoes,kg,6.0,79.69,478.14
+2025-10-23,Islamabad,Onions,kg,6.0,147.15,882.9000000000001
+2025-10-30,Islamabad,Onions,kg,6.0,222.98,1337.8799999999999
+2025-11-06,Islamabad,Onions,kg,6.0,213.39,1280.34
+2025-11-13,Islamabad,Onions,kg,6.0,199.5,1197.0
+2025-11-20,Islamabad,Onions,kg,6.0,171.02,1026.1200000000001
+2025-11-27,Islamabad,Onions,kg,6.0,162.57,975.42
+2025-12-04,Islamabad,Onions,kg,6.0,162.57,975.42
+2025-12-11,Islamabad,Onions,kg,6.0,135.39,812.3399999999999
+2025-12-18,Islamabad,Onions,kg,6.0,132.94,797.64
+2025-12-24,Islamabad,Onions,kg,6.0,128.01,768.06
+2026-01-01,Islamabad,Onions,kg,6.0,114.75,688.5
+2026-01-08,Islamabad,Onions,kg,6.0,107.95,647.7
+2026-01-15,Islamabad,Onions,kg,6.0,102.08,612.48
+2026-01-22,Islamabad,Onions,kg,6.0,102.08,612.48
+2026-01-29,Islamabad,Onions,kg,6.0,97.76,586.5600000000001
+2026-02-04,Islamabad,Onions,kg,6.0,97.76,586.5600000000001
+2026-02-12,Islamabad,Onions,kg,6.0,97.76,586.5600000000001
+2026-02-19,Islamabad,Onions,kg,6.0,91.14,546.84
+2026-02-26,Islamabad,Onions,kg,6.0,87.81,526.86
+2026-03-05,Islamabad,Onions,kg,6.0,83.63,501.78
+2026-03-11,Islamabad,Onions,kg,6.0,94.13,564.78
+2026-03-18,Islamabad,Onions,kg,6.0,105.03,630.1800000000001
+2026-03-26,Islamabad,Onions,kg,6.0,136.27,817.6200000000001
+2026-04-02,Islamabad,Onions,kg,6.0,118.72,712.3199999999999
+2026-04-09,Islamabad,Onions,kg,6.0,143.61,861.6600000000001
+2026-04-16,Islamabad,Onions,kg,6.0,118.51,711.0600000000001
+2026-04-23,Islamabad,Onions,kg,6.0,106.61,639.66
+2026-04-30,Islamabad,Onions,kg,6.0,109.13,654.78
+2026-05-07,Islamabad,Onions,kg,6.0,98.96,593.76
+2026-05-14,Islamabad,Onions,kg,6.0,102.91,617.46
+2026-05-21,Islamabad,Onions,kg,6.0,102.91,617.46
+2026-06-04,Islamabad,Onions,kg,6.0,128.9,773.4000000000001
+2026-06-11,Islamabad,Onions,kg,6.0,115.9,695.4000000000001
+2026-06-18,Islamabad,Onions,kg,6.0,115.9,695.4000000000001
+2026-07-02,Islamabad,Onions,kg,6.0,115.9,695.4000000000001
+2025-10-23,Islamabad,Tomatoes,kg,4.0,361.05,1444.2
+2025-10-30,Islamabad,Tomatoes,kg,4.0,222.69,890.76
+2025-11-06,Islamabad,Tomatoes,kg,4.0,202.55,810.2
+2025-11-13,Islamabad,Tomatoes,kg,4.0,181.74,726.96
+2025-11-20,Islamabad,Tomatoes,kg,4.0,240.91,963.64
+2025-11-27,Islamabad,Tomatoes,kg,4.0,209.12,836.48
+2025-12-04,Islamabad,Tomatoes,kg,4.0,153.5,614.0
+2025-12-11,Islamabad,Tomatoes,kg,4.0,127.55,510.2
+2025-12-18,Islamabad,Tomatoes,kg,4.0,122.82,491.28
+2025-12-24,Islamabad,Tomatoes,kg,4.0,99.85,399.4
+2026-01-01,Islamabad,Tomatoes,kg,4.0,99.85,399.4
+2026-01-08,Islamabad,Tomatoes,kg,4.0,99.85,399.4
+2026-01-15,Islamabad,Tomatoes,kg,4.0,115.16,460.64
+2026-01-22,Islamabad,Tomatoes,kg,4.0,134.49,537.96
+2026-01-29,Islamabad,Tomatoes,kg,4.0,165.56,662.24
+2026-02-04,Islamabad,Tomatoes,kg,4.0,165.56,662.24
+2026-02-12,Islamabad,Tomatoes,kg,4.0,137.08,548.32
+2026-02-19,Islamabad,Tomatoes,kg,4.0,114.32,457.28
+2026-02-26,Islamabad,Tomatoes,kg,4.0,90.69,362.76
+2026-03-05,Islamabad,Tomatoes,kg,4.0,86.5,346.0
+2026-03-11,Islamabad,Tomatoes,kg,4.0,86.5,346.0
+2026-03-18,Islamabad,Tomatoes,kg,4.0,108.41,433.64
+2026-03-26,Islamabad,Tomatoes,kg,4.0,172.38,689.52
+2026-04-02,Islamabad,Tomatoes,kg,4.0,129.19,516.76
+2026-04-09,Islamabad,Tomatoes,kg,4.0,150.68,602.72
+2026-04-16,Islamabad,Tomatoes,kg,4.0,126.31,505.24
+2026-04-23,Islamabad,Tomatoes,kg,4.0,103.73,414.92
+2026-04-30,Islamabad,Tomatoes,kg,4.0,96.14,384.56
+2026-05-07,Islamabad,Tomatoes,kg,4.0,93.45,373.8
+2026-05-14,Islamabad,Tomatoes,kg,4.0,98.66,394.64
+2026-05-21,Islamabad,Tomatoes,kg,4.0,102.78,411.12
+2026-06-04,Islamabad,Tomatoes,kg,4.0,96.99,387.96
+2026-06-11,Islamabad,Tomatoes,kg,4.0,136.77,547.08
+2026-06-18,Islamabad,Tomatoes,kg,4.0,133.66,534.64
+2026-07-02,Islamabad,Tomatoes,kg,4.0,296.1,1184.4
+2025-10-23,Islamabad,Sugar,kg,6.0,191.52,1149.1200000000001
+2025-10-30,Islamabad,Sugar,kg,6.0,191.52,1149.1200000000001
+2025-11-06,Islamabad,Sugar,kg,6.0,190.72,1144.32
+2025-11-13,Islamabad,Sugar,kg,6.0,185.42,1112.52
+2025-11-20,Islamabad,Sugar,kg,6.0,185.42,1112.52
+2025-11-27,Islamabad,Sugar,kg,6.0,183.88,1103.28
+2025-12-04,Islamabad,Sugar,kg,6.0,180.81,1084.8600000000001
+2025-12-11,Islamabad,Sugar,kg,6.0,178.32,1069.92
+2025-12-18,Islamabad,Sugar,kg,6.0,167.05,1002.3000000000001
+2025-12-24,Islamabad,Sugar,kg,6.0,157.91,947.46
+2026-01-01,Islamabad,Sugar,kg,6.0,155.16,930.96
+2026-01-08,Islamabad,Sugar,kg,6.0,156.82,940.92
+2026-01-15,Islamabad,Sugar,kg,6.0,157.99,947.94
+2026-01-22,Islamabad,Sugar,kg,6.0,157.32,943.92
+2026-01-29,Islamabad,Sugar,kg,6.0,157.32,943.92
+2026-02-04,Islamabad,Sugar,kg,6.0,157.32,943.92
+2026-02-12,Islamabad,Sugar,kg,6.0,156.65,939.9000000000001
+2026-02-19,Islamabad,Sugar,kg,6.0,156.65,939.9000000000001
+2026-02-26,Islamabad,Sugar,kg,6.0,156.65,939.9000000000001
+2026-03-05,Islamabad,Sugar,kg,6.0,156.65,939.9000000000001
+2026-03-11,Islamabad,Sugar,kg,6.0,153.79,922.74
+2026-03-18,Islamabad,Sugar,kg,6.0,152.07,912.42
+2026-03-26,Islamabad,Sugar,kg,6.0,152.07,912.42
+2026-04-02,Islamabad,Sugar,kg,6.0,150.66,903.96
+2026-04-09,Islamabad,Sugar,kg,6.0,152.16,912.96
+2026-04-16,Islamabad,Sugar,kg,6.0,152.16,912.96
+2026-04-23,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-04-30,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-05-07,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-05-14,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-05-21,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-06-04,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-06-11,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-06-18,Islamabad,Sugar,kg,6.0,150.0,900.0
+2026-07-02,Islamabad,Sugar,kg,6.0,150.0,900.0
+2025-10-23,Karachi,Wheat Flour,kg,60.0,120.766,7245.96
+2025-10-30,Karachi,Wheat Flour,kg,60.0,120.99300000000001,7259.580000000001
+2025-11-06,Karachi,Wheat Flour,kg,60.0,120.3875,7223.25
+2025-11-13,Karachi,Wheat Flour,kg,60.0,120.09,7205.400000000001
+2025-11-20,Karachi,Wheat Flour,kg,60.0,116.316,6978.96
+2025-11-27,Karachi,Wheat Flour,kg,60.0,114.46,6867.599999999999
+2025-12-04,Karachi,Wheat Flour,kg,60.0,114.3125,6858.75
+2025-12-11,Karachi,Wheat Flour,kg,60.0,120.826,7249.5599999999995
+2025-12-18,Karachi,Wheat Flour,kg,60.0,121.4935,7289.61
+2025-12-24,Karachi,Wheat Flour,kg,60.0,121.4935,7289.61
+2026-01-01,Karachi,Wheat Flour,kg,60.0,121.33699999999999,7280.219999999999
+2026-01-08,Karachi,Wheat Flour,kg,60.0,121.7885,7307.3099999999995
+2026-01-15,Karachi,Wheat Flour,kg,60.0,122.4425,7346.549999999999
+2026-01-22,Karachi,Wheat Flour,kg,60.0,129.4715,7768.289999999999
+2026-01-29,Karachi,Wheat Flour,kg,60.0,129.7765,7786.59
+2026-02-04,Karachi,Wheat Flour,kg,60.0,129.5755,7774.530000000001
+2026-02-12,Karachi,Wheat Flour,kg,60.0,125.843,7550.58
+2026-02-19,Karachi,Wheat Flour,kg,60.0,125.025,7501.5
+2026-02-26,Karachi,Wheat Flour,kg,60.0,121.2275,7273.650000000001
+2026-03-05,Karachi,Wheat Flour,kg,60.0,118.27149999999999,7096.289999999999
+2026-03-11,Karachi,Wheat Flour,kg,60.0,118.737,7124.219999999999
+2026-03-18,Karachi,Wheat Flour,kg,60.0,118.58399999999999,7115.039999999999
+2026-03-26,Karachi,Wheat Flour,kg,60.0,115.646,6938.76
+2026-04-02,Karachi,Wheat Flour,kg,60.0,111.8625,6711.75
+2026-04-09,Karachi,Wheat Flour,kg,60.0,109.89000000000001,6593.400000000001
+2026-04-16,Karachi,Wheat Flour,kg,60.0,107.8545,6471.27
+2026-04-23,Karachi,Wheat Flour,kg,60.0,109.3605,6561.63
+2026-04-30,Karachi,Wheat Flour,kg,60.0,119.9125,7194.75
+2026-05-07,Karachi,Wheat Flour,kg,60.0,120.6445,7238.67
+2026-05-14,Karachi,Wheat Flour,kg,60.0,127.22449999999999,7633.469999999999
+2026-05-21,Karachi,Wheat Flour,kg,60.0,129.3425,7760.55
+2026-06-04,Karachi,Wheat Flour,kg,60.0,129.3315,7759.89
+2026-06-11,Karachi,Wheat Flour,kg,60.0,129.622,7777.320000000001
+2026-06-18,Karachi,Wheat Flour,kg,60.0,129.392,7763.5199999999995
+2026-07-02,Karachi,Wheat Flour,kg,60.0,140.6655,8439.93
+2025-10-23,Karachi,Rice Basmati (Broken),kg,6.0,283.56,1701.3600000000001
+2025-10-30,Karachi,Rice Basmati (Broken),kg,6.0,283.56,1701.3600000000001
+2025-11-06,Karachi,Rice Basmati (Broken),kg,6.0,283.56,1701.3600000000001
+2025-11-13,Karachi,Rice Basmati (Broken),kg,6.0,282.93,1697.58
+2025-11-20,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2025-11-27,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2025-12-04,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2025-12-11,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2025-12-18,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2025-12-24,Karachi,Rice Basmati (Broken),kg,6.0,274.73,1648.38
+2026-01-01,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-01-08,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-01-15,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-01-22,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-01-29,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-02-04,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-02-12,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-02-19,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-02-26,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-03-05,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-03-11,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-03-18,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-03-26,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-04-02,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-04-09,Karachi,Rice Basmati (Broken),kg,6.0,273.45,1640.6999999999998
+2026-04-16,Karachi,Rice Basmati (Broken),kg,6.0,275.04,1650.2400000000002
+2026-04-23,Karachi,Rice Basmati (Broken),kg,6.0,275.04,1650.2400000000002
+2026-04-30,Karachi,Rice Basmati (Broken),kg,6.0,275.04,1650.2400000000002
+2026-05-07,Karachi,Rice Basmati (Broken),kg,6.0,275.04,1650.2400000000002
+2026-05-14,Karachi,Rice Basmati (Broken),kg,6.0,275.66,1653.96
+2026-05-21,Karachi,Rice Basmati (Broken),kg,6.0,276.9,1661.3999999999999
+2026-06-04,Karachi,Rice Basmati (Broken),kg,6.0,276.9,1661.3999999999999
+2026-06-11,Karachi,Rice Basmati (Broken),kg,6.0,276.9,1661.3999999999999
+2026-06-18,Karachi,Rice Basmati (Broken),kg,6.0,276.9,1661.3999999999999
+2026-07-02,Karachi,Rice Basmati (Broken),kg,6.0,277.53,1665.1799999999998
+2025-10-23,Karachi,Chicken (Live Broiler),kg,4.0,331.62,1326.48
+2025-10-30,Karachi,Chicken (Live Broiler),kg,4.0,336.52,1346.08
+2025-11-06,Karachi,Chicken (Live Broiler),kg,4.0,328.92,1315.68
+2025-11-13,Karachi,Chicken (Live Broiler),kg,4.0,379.9,1519.6
+2025-11-20,Karachi,Chicken (Live Broiler),kg,4.0,362.93,1451.72
+2025-11-27,Karachi,Chicken (Live Broiler),kg,4.0,359.0,1436.0
+2025-12-04,Karachi,Chicken (Live Broiler),kg,4.0,350.54,1402.16
+2025-12-11,Karachi,Chicken (Live Broiler),kg,4.0,400.83,1603.32
+2025-12-18,Karachi,Chicken (Live Broiler),kg,4.0,473.1,1892.4
+2025-12-24,Karachi,Chicken (Live Broiler),kg,4.0,499.91,1999.64
+2026-01-01,Karachi,Chicken (Live Broiler),kg,4.0,468.02,1872.08
+2026-01-08,Karachi,Chicken (Live Broiler),kg,4.0,471.68,1886.72
+2026-01-15,Karachi,Chicken (Live Broiler),kg,4.0,437.15,1748.6
+2026-01-22,Karachi,Chicken (Live Broiler),kg,4.0,371.33,1485.32
+2026-01-29,Karachi,Chicken (Live Broiler),kg,4.0,366.23,1464.92
+2026-02-04,Karachi,Chicken (Live Broiler),kg,4.0,351.12,1404.48
+2026-02-12,Karachi,Chicken (Live Broiler),kg,4.0,350.51,1402.04
+2026-02-19,Karachi,Chicken (Live Broiler),kg,4.0,382.69,1530.76
+2026-02-26,Karachi,Chicken (Live Broiler),kg,4.0,364.36,1457.44
+2026-03-05,Karachi,Chicken (Live Broiler),kg,4.0,412.18,1648.72
+2026-03-11,Karachi,Chicken (Live Broiler),kg,4.0,422.3,1689.2
+2026-03-18,Karachi,Chicken (Live Broiler),kg,4.0,468.32,1873.28
+2026-03-26,Karachi,Chicken (Live Broiler),kg,4.0,453.4,1813.6
+2026-04-02,Karachi,Chicken (Live Broiler),kg,4.0,457.68,1830.72
+2026-04-09,Karachi,Chicken (Live Broiler),kg,4.0,443.84,1775.36
+2026-04-16,Karachi,Chicken (Live Broiler),kg,4.0,413.76,1655.04
+2026-04-23,Karachi,Chicken (Live Broiler),kg,4.0,416.53,1666.12
+2026-04-30,Karachi,Chicken (Live Broiler),kg,4.0,405.93,1623.72
+2026-05-07,Karachi,Chicken (Live Broiler),kg,4.0,484.77,1939.08
+2026-05-14,Karachi,Chicken (Live Broiler),kg,4.0,442.67,1770.68
+2026-05-21,Karachi,Chicken (Live Broiler),kg,4.0,416.96,1667.84
+2026-06-04,Karachi,Chicken (Live Broiler),kg,4.0,345.06,1380.24
+2026-06-11,Karachi,Chicken (Live Broiler),kg,4.0,338.0,1352.0
+2026-06-18,Karachi,Chicken (Live Broiler),kg,4.0,349.02,1396.08
+2026-07-02,Karachi,Chicken (Live Broiler),kg,4.0,304.65,1218.6
+2025-10-23,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-10-30,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-11-06,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-11-13,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-11-20,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-11-27,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-12-04,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-12-11,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-12-18,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2025-12-24,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-01-01,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-01-08,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-01-15,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-01-22,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-01-29,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-02-04,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-02-12,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-02-19,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-02-26,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-03-05,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-03-11,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-03-18,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-03-26,Karachi,Fresh Milk,litre,30.0,220.0,6600.0
+2026-04-02,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-04-09,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-04-16,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-04-23,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-04-30,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-05-07,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-05-14,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-05-21,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-06-04,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-06-11,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-06-18,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2026-07-02,Karachi,Fresh Milk,litre,30.0,240.0,7200.0
+2025-10-23,Karachi,Eggs (Farm),dozen,2.0,341.2,682.4
+2025-10-30,Karachi,Eggs (Farm),dozen,2.0,351.64,703.28
+2025-11-06,Karachi,Eggs (Farm),dozen,2.0,359.54,719.08
+2025-11-13,Karachi,Eggs (Farm),dozen,2.0,360.29,720.58
+2025-11-20,Karachi,Eggs (Farm),dozen,2.0,360.74,721.48
+2025-11-27,Karachi,Eggs (Farm),dozen,2.0,360.74,721.48
+2025-12-04,Karachi,Eggs (Farm),dozen,2.0,361.5,723.0
+2025-12-11,Karachi,Eggs (Farm),dozen,2.0,362.4,724.8
+2025-12-18,Karachi,Eggs (Farm),dozen,2.0,370.3,740.6
+2025-12-24,Karachi,Eggs (Farm),dozen,2.0,372.7,745.4
+2026-01-01,Karachi,Eggs (Farm),dozen,2.0,345.97,691.94
+2026-01-08,Karachi,Eggs (Farm),dozen,2.0,342.4,684.8
+2026-01-15,Karachi,Eggs (Farm),dozen,2.0,343.0,686.0
+2026-01-22,Karachi,Eggs (Farm),dozen,2.0,354.51,709.02
+2026-01-29,Karachi,Eggs (Farm),dozen,2.0,356.33,712.66
+2026-02-04,Karachi,Eggs (Farm),dozen,2.0,356.33,712.66
+2026-02-12,Karachi,Eggs (Farm),dozen,2.0,286.54,573.08
+2026-02-19,Karachi,Eggs (Farm),dozen,2.0,245.65,491.3
+2026-02-26,Karachi,Eggs (Farm),dozen,2.0,242.38,484.76
+2026-03-05,Karachi,Eggs (Farm),dozen,2.0,210.4,420.8
+2026-03-11,Karachi,Eggs (Farm),dozen,2.0,222.18,444.36
+2026-03-18,Karachi,Eggs (Farm),dozen,2.0,230.57,461.14
+2026-03-26,Karachi,Eggs (Farm),dozen,2.0,237.54,475.08
+2026-04-02,Karachi,Eggs (Farm),dozen,2.0,240.53,481.06
+2026-04-09,Karachi,Eggs (Farm),dozen,2.0,252.38,504.76
+2026-04-16,Karachi,Eggs (Farm),dozen,2.0,259.24,518.48
+2026-04-23,Karachi,Eggs (Farm),dozen,2.0,259.24,518.48
+2026-04-30,Karachi,Eggs (Farm),dozen,2.0,259.24,518.48
+2026-05-07,Karachi,Eggs (Farm),dozen,2.0,259.08,518.16
+2026-05-14,Karachi,Eggs (Farm),dozen,2.0,242.35,484.7
+2026-05-21,Karachi,Eggs (Farm),dozen,2.0,242.35,484.7
+2026-06-04,Karachi,Eggs (Farm),dozen,2.0,247.5,495.0
+2026-06-11,Karachi,Eggs (Farm),dozen,2.0,217.21,434.42
+2026-06-18,Karachi,Eggs (Farm),dozen,2.0,218.13,436.26
+2026-07-02,Karachi,Eggs (Farm),dozen,2.0,234.04,468.08
+2025-10-23,Karachi,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-10-30,Karachi,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-11-06,Karachi,Cooking Oil (5L Tin),litre,4.0,582.984,2331.936
+2025-11-13,Karachi,Cooking Oil (5L Tin),litre,4.0,588.176,2352.704
+2025-11-20,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-27,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-04,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-11,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-18,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-24,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2026-01-01,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2026-01-08,Karachi,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2026-01-15,Karachi,Cooking Oil (5L Tin),litre,4.0,597.0,2388.0
+2026-01-22,Karachi,Cooking Oil (5L Tin),litre,4.0,597.0,2388.0
+2026-01-29,Karachi,Cooking Oil (5L Tin),litre,4.0,597.0,2388.0
+2026-02-04,Karachi,Cooking Oil (5L Tin),litre,4.0,596.0899999999999,2384.3599999999997
+2026-02-12,Karachi,Cooking Oil (5L Tin),litre,4.0,595.908,2383.632
+2026-02-19,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-26,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-05,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-11,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-18,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-26,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-02,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-09,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-16,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-23,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-30,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-07,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-14,Karachi,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-21,Karachi,Cooking Oil (5L Tin),litre,4.0,599.864,2399.456
+2026-06-04,Karachi,Cooking Oil (5L Tin),litre,4.0,601.6800000000001,2406.7200000000003
+2026-06-11,Karachi,Cooking Oil (5L Tin),litre,4.0,604.414,2417.656
+2026-06-18,Karachi,Cooking Oil (5L Tin),litre,4.0,609.0,2436.0
+2026-07-02,Karachi,Cooking Oil (5L Tin),litre,4.0,609.362,2437.448
+2025-10-23,Karachi,Pulse Masoor,kg,2.0,308.09,616.18
+2025-10-30,Karachi,Pulse Masoor,kg,2.0,306.85,613.7
+2025-11-06,Karachi,Pulse Masoor,kg,2.0,302.51,605.02
+2025-11-13,Karachi,Pulse Masoor,kg,2.0,301.32,602.64
+2025-11-20,Karachi,Pulse Masoor,kg,2.0,297.72,595.44
+2025-11-27,Karachi,Pulse Masoor,kg,2.0,295.28,590.56
+2025-12-04,Karachi,Pulse Masoor,kg,2.0,290.98,581.96
+2025-12-11,Karachi,Pulse Masoor,kg,2.0,289.72,579.44
+2025-12-18,Karachi,Pulse Masoor,kg,2.0,289.16,578.32
+2025-12-24,Karachi,Pulse Masoor,kg,2.0,288.03,576.06
+2026-01-01,Karachi,Pulse Masoor,kg,2.0,278.7,557.4
+2026-01-08,Karachi,Pulse Masoor,kg,2.0,274.72,549.44
+2026-01-15,Karachi,Pulse Masoor,kg,2.0,273.78,547.56
+2026-01-22,Karachi,Pulse Masoor,kg,2.0,274.11,548.22
+2026-01-29,Karachi,Pulse Masoor,kg,2.0,267.96,535.92
+2026-02-04,Karachi,Pulse Masoor,kg,2.0,261.89,523.78
+2026-02-12,Karachi,Pulse Masoor,kg,2.0,261.31,522.62
+2026-02-19,Karachi,Pulse Masoor,kg,2.0,259.4,518.8
+2026-02-26,Karachi,Pulse Masoor,kg,2.0,259.4,518.8
+2026-03-05,Karachi,Pulse Masoor,kg,2.0,260.3,520.6
+2026-03-11,Karachi,Pulse Masoor,kg,2.0,260.3,520.6
+2026-03-18,Karachi,Pulse Masoor,kg,2.0,259.75,519.5
+2026-03-26,Karachi,Pulse Masoor,kg,2.0,259.75,519.5
+2026-04-02,Karachi,Pulse Masoor,kg,2.0,259.75,519.5
+2026-04-09,Karachi,Pulse Masoor,kg,2.0,259.75,519.5
+2026-04-16,Karachi,Pulse Masoor,kg,2.0,262.24,524.48
+2026-04-23,Karachi,Pulse Masoor,kg,2.0,265.16,530.32
+2026-04-30,Karachi,Pulse Masoor,kg,2.0,265.16,530.32
+2026-05-07,Karachi,Pulse Masoor,kg,2.0,265.16,530.32
+2026-05-14,Karachi,Pulse Masoor,kg,2.0,266.41,532.82
+2026-05-21,Karachi,Pulse Masoor,kg,2.0,266.41,532.82
+2026-06-04,Karachi,Pulse Masoor,kg,2.0,262.02,524.04
+2026-06-11,Karachi,Pulse Masoor,kg,2.0,261.07,522.14
+2026-06-18,Karachi,Pulse Masoor,kg,2.0,260.48,520.96
+2026-07-02,Karachi,Pulse Masoor,kg,2.0,260.48,520.96
+2025-10-23,Karachi,Pulse Gram (Chana),kg,2.0,309.87,619.74
+2025-10-30,Karachi,Pulse Gram (Chana),kg,2.0,307.37,614.74
+2025-11-06,Karachi,Pulse Gram (Chana),kg,2.0,293.3,586.6
+2025-11-13,Karachi,Pulse Gram (Chana),kg,2.0,286.82,573.64
+2025-11-20,Karachi,Pulse Gram (Chana),kg,2.0,283.15,566.3
+2025-11-27,Karachi,Pulse Gram (Chana),kg,2.0,280.24,560.48
+2025-12-04,Karachi,Pulse Gram (Chana),kg,2.0,278.49,556.98
+2025-12-11,Karachi,Pulse Gram (Chana),kg,2.0,271.12,542.24
+2025-12-18,Karachi,Pulse Gram (Chana),kg,2.0,268.74,537.48
+2025-12-24,Karachi,Pulse Gram (Chana),kg,2.0,268.13,536.26
+2026-01-01,Karachi,Pulse Gram (Chana),kg,2.0,262.35,524.7
+2026-01-08,Karachi,Pulse Gram (Chana),kg,2.0,252.06,504.12
+2026-01-15,Karachi,Pulse Gram (Chana),kg,2.0,249.72,499.44
+2026-01-22,Karachi,Pulse Gram (Chana),kg,2.0,252.31,504.62
+2026-01-29,Karachi,Pulse Gram (Chana),kg,2.0,256.59,513.18
+2026-02-04,Karachi,Pulse Gram (Chana),kg,2.0,256.59,513.18
+2026-02-12,Karachi,Pulse Gram (Chana),kg,2.0,256.6,513.2
+2026-02-19,Karachi,Pulse Gram (Chana),kg,2.0,255.98,511.96
+2026-02-26,Karachi,Pulse Gram (Chana),kg,2.0,255.41,510.82
+2026-03-05,Karachi,Pulse Gram (Chana),kg,2.0,255.41,510.82
+2026-03-11,Karachi,Pulse Gram (Chana),kg,2.0,255.41,510.82
+2026-03-18,Karachi,Pulse Gram (Chana),kg,2.0,255.41,510.82
+2026-03-26,Karachi,Pulse Gram (Chana),kg,2.0,253.45,506.9
+2026-04-02,Karachi,Pulse Gram (Chana),kg,2.0,253.45,506.9
+2026-04-09,Karachi,Pulse Gram (Chana),kg,2.0,253.45,506.9
+2026-04-16,Karachi,Pulse Gram (Chana),kg,2.0,252.83,505.66
+2026-04-23,Karachi,Pulse Gram (Chana),kg,2.0,252.83,505.66
+2026-04-30,Karachi,Pulse Gram (Chana),kg,2.0,253.45,506.9
+2026-05-07,Karachi,Pulse Gram (Chana),kg,2.0,254.69,509.38
+2026-05-14,Karachi,Pulse Gram (Chana),kg,2.0,256.5,513.0
+2026-05-21,Karachi,Pulse Gram (Chana),kg,2.0,255.31,510.62
+2026-06-04,Karachi,Pulse Gram (Chana),kg,2.0,254.07,508.14
+2026-06-11,Karachi,Pulse Gram (Chana),kg,2.0,254.07,508.14
+2026-06-18,Karachi,Pulse Gram (Chana),kg,2.0,254.07,508.14
+2026-07-02,Karachi,Pulse Gram (Chana),kg,2.0,254.07,508.14
+2025-10-23,Karachi,Potatoes,kg,6.0,77.4,464.40000000000003
+2025-10-30,Karachi,Potatoes,kg,6.0,76.78,460.68
+2025-11-06,Karachi,Potatoes,kg,6.0,76.78,460.68
+2025-11-13,Karachi,Potatoes,kg,6.0,76.78,460.68
+2025-11-20,Karachi,Potatoes,kg,6.0,76.78,460.68
+2025-11-27,Karachi,Potatoes,kg,6.0,82.11,492.65999999999997
+2025-12-04,Karachi,Potatoes,kg,6.0,81.55,489.29999999999995
+2025-12-11,Karachi,Potatoes,kg,6.0,77.52,465.12
+2025-12-18,Karachi,Potatoes,kg,6.0,71.57,429.41999999999996
+2025-12-24,Karachi,Potatoes,kg,6.0,63.95,383.70000000000005
+2026-01-01,Karachi,Potatoes,kg,6.0,59.52,357.12
+2026-01-08,Karachi,Potatoes,kg,6.0,56.9,341.4
+2026-01-15,Karachi,Potatoes,kg,6.0,56.66,339.96
+2026-01-22,Karachi,Potatoes,kg,6.0,54.19,325.14
+2026-01-29,Karachi,Potatoes,kg,6.0,52.14,312.84000000000003
+2026-02-04,Karachi,Potatoes,kg,6.0,50.7,304.20000000000005
+2026-02-12,Karachi,Potatoes,kg,6.0,48.68,292.08
+2026-02-19,Karachi,Potatoes,kg,6.0,47.38,284.28000000000003
+2026-02-26,Karachi,Potatoes,kg,6.0,46.39,278.34000000000003
+2026-03-05,Karachi,Potatoes,kg,6.0,46.7,280.20000000000005
+2026-03-11,Karachi,Potatoes,kg,6.0,47.66,285.96
+2026-03-18,Karachi,Potatoes,kg,6.0,47.34,284.04
+2026-03-26,Karachi,Potatoes,kg,6.0,46.82,280.92
+2026-04-02,Karachi,Potatoes,kg,6.0,49.57,297.42
+2026-04-09,Karachi,Potatoes,kg,6.0,49.97,299.82
+2026-04-16,Karachi,Potatoes,kg,6.0,49.3,295.79999999999995
+2026-04-23,Karachi,Potatoes,kg,6.0,49.63,297.78000000000003
+2026-04-30,Karachi,Potatoes,kg,6.0,49.36,296.15999999999997
+2026-05-07,Karachi,Potatoes,kg,6.0,49.02,294.12
+2026-05-14,Karachi,Potatoes,kg,6.0,48.04,288.24
+2026-05-21,Karachi,Potatoes,kg,6.0,48.04,288.24
+2026-06-04,Karachi,Potatoes,kg,6.0,55.94,335.64
+2026-06-11,Karachi,Potatoes,kg,6.0,56.56,339.36
+2026-06-18,Karachi,Potatoes,kg,6.0,54.03,324.18
+2026-07-02,Karachi,Potatoes,kg,6.0,56.85,341.1
+2025-10-23,Karachi,Onions,kg,6.0,112.63,675.78
+2025-10-30,Karachi,Onions,kg,6.0,195.85,1175.1
+2025-11-06,Karachi,Onions,kg,6.0,152.96,917.76
+2025-11-13,Karachi,Onions,kg,6.0,152.05,912.3000000000001
+2025-11-20,Karachi,Onions,kg,6.0,136.66,819.96
+2025-11-27,Karachi,Onions,kg,6.0,113.52,681.12
+2025-12-04,Karachi,Onions,kg,6.0,101.81,610.86
+2025-12-11,Karachi,Onions,kg,6.0,99.57,597.42
+2025-12-18,Karachi,Onions,kg,6.0,95.01,570.0600000000001
+2025-12-24,Karachi,Onions,kg,6.0,83.66,501.96
+2026-01-01,Karachi,Onions,kg,6.0,75.67,454.02
+2026-01-08,Karachi,Onions,kg,6.0,73.12,438.72
+2026-01-15,Karachi,Onions,kg,6.0,69.36,416.15999999999997
+2026-01-22,Karachi,Onions,kg,6.0,65.46,392.76
+2026-01-29,Karachi,Onions,kg,6.0,59.69,358.14
+2026-02-04,Karachi,Onions,kg,6.0,61.65,369.9
+2026-02-12,Karachi,Onions,kg,6.0,63.47,380.82
+2026-02-19,Karachi,Onions,kg,6.0,64.89,389.34000000000003
+2026-02-26,Karachi,Onions,kg,6.0,63.58,381.48
+2026-03-05,Karachi,Onions,kg,6.0,60.39,362.34000000000003
+2026-03-11,Karachi,Onions,kg,6.0,67.76,406.56000000000006
+2026-03-18,Karachi,Onions,kg,6.0,61.89,371.34000000000003
+2026-03-26,Karachi,Onions,kg,6.0,68.96,413.76
+2026-04-02,Karachi,Onions,kg,6.0,68.58,411.48
+2026-04-09,Karachi,Onions,kg,6.0,70.59,423.54
+2026-04-16,Karachi,Onions,kg,6.0,69.42,416.52
+2026-04-23,Karachi,Onions,kg,6.0,65.73,394.38
+2026-04-30,Karachi,Onions,kg,6.0,66.84,401.04
+2026-05-07,Karachi,Onions,kg,6.0,69.16,414.96
+2026-05-14,Karachi,Onions,kg,6.0,70.67,424.02
+2026-05-21,Karachi,Onions,kg,6.0,80.94,485.64
+2026-06-04,Karachi,Onions,kg,6.0,93.8,562.8
+2026-06-11,Karachi,Onions,kg,6.0,85.21,511.26
+2026-06-18,Karachi,Onions,kg,6.0,79.5,477.0
+2026-07-02,Karachi,Onions,kg,6.0,92.31,553.86
+2025-10-23,Karachi,Tomatoes,kg,4.0,298.44,1193.76
+2025-10-30,Karachi,Tomatoes,kg,4.0,153.8,615.2
+2025-11-06,Karachi,Tomatoes,kg,4.0,87.8,351.2
+2025-11-13,Karachi,Tomatoes,kg,4.0,117.33,469.32
+2025-11-20,Karachi,Tomatoes,kg,4.0,174.43,697.72
+2025-11-27,Karachi,Tomatoes,kg,4.0,121.2,484.8
+2025-12-04,Karachi,Tomatoes,kg,4.0,81.93,327.72
+2025-12-11,Karachi,Tomatoes,kg,4.0,65.79,263.16
+2025-12-18,Karachi,Tomatoes,kg,4.0,56.88,227.52
+2025-12-24,Karachi,Tomatoes,kg,4.0,48.45,193.8
+2026-01-01,Karachi,Tomatoes,kg,4.0,44.66,178.64
+2026-01-08,Karachi,Tomatoes,kg,4.0,43.57,174.28
+2026-01-15,Karachi,Tomatoes,kg,4.0,61.93,247.72
+2026-01-22,Karachi,Tomatoes,kg,4.0,67.99,271.96
+2026-01-29,Karachi,Tomatoes,kg,4.0,73.17,292.68
+2026-02-04,Karachi,Tomatoes,kg,4.0,88.42,353.68
+2026-02-12,Karachi,Tomatoes,kg,4.0,76.87,307.48
+2026-02-19,Karachi,Tomatoes,kg,4.0,77.54,310.16
+2026-02-26,Karachi,Tomatoes,kg,4.0,66.6,266.4
+2026-03-05,Karachi,Tomatoes,kg,4.0,56.85,227.4
+2026-03-11,Karachi,Tomatoes,kg,4.0,51.32,205.28
+2026-03-18,Karachi,Tomatoes,kg,4.0,52.01,208.04
+2026-03-26,Karachi,Tomatoes,kg,4.0,53.38,213.52
+2026-04-02,Karachi,Tomatoes,kg,4.0,58.73,234.92
+2026-04-09,Karachi,Tomatoes,kg,4.0,80.24,320.96
+2026-04-16,Karachi,Tomatoes,kg,4.0,110.27,441.08
+2026-04-23,Karachi,Tomatoes,kg,4.0,74.46,297.84
+2026-04-30,Karachi,Tomatoes,kg,4.0,68.07,272.28
+2026-05-07,Karachi,Tomatoes,kg,4.0,61.8,247.2
+2026-05-14,Karachi,Tomatoes,kg,4.0,76.62,306.48
+2026-05-21,Karachi,Tomatoes,kg,4.0,104.26,417.04
+2026-06-04,Karachi,Tomatoes,kg,4.0,91.52,366.08
+2026-06-11,Karachi,Tomatoes,kg,4.0,105.22,420.88
+2026-06-18,Karachi,Tomatoes,kg,4.0,134.5,538.0
+2026-07-02,Karachi,Tomatoes,kg,4.0,306.17,1224.68
+2025-10-23,Karachi,Sugar,kg,6.0,188.9,1133.4
+2025-10-30,Karachi,Sugar,kg,6.0,191.8,1150.8000000000002
+2025-11-06,Karachi,Sugar,kg,6.0,191.19,1147.1399999999999
+2025-11-13,Karachi,Sugar,kg,6.0,189.06,1134.3600000000001
+2025-11-20,Karachi,Sugar,kg,6.0,197.86,1187.16
+2025-11-27,Karachi,Sugar,kg,6.0,212.23,1273.3799999999999
+2025-12-04,Karachi,Sugar,kg,6.0,197.17,1183.02
+2025-12-11,Karachi,Sugar,kg,6.0,180.39,1082.34
+2025-12-18,Karachi,Sugar,kg,6.0,165.97,995.8199999999999
+2025-12-24,Karachi,Sugar,kg,6.0,159.26,955.56
+2026-01-01,Karachi,Sugar,kg,6.0,151.38,908.28
+2026-01-08,Karachi,Sugar,kg,6.0,152.93,917.58
+2026-01-15,Karachi,Sugar,kg,6.0,154.74,928.44
+2026-01-22,Karachi,Sugar,kg,6.0,153.09,918.54
+2026-01-29,Karachi,Sugar,kg,6.0,152.36,914.1600000000001
+2026-02-04,Karachi,Sugar,kg,6.0,151.77,910.6200000000001
+2026-02-12,Karachi,Sugar,kg,6.0,151.02,906.1200000000001
+2026-02-19,Karachi,Sugar,kg,6.0,150.43,902.58
+2026-02-26,Karachi,Sugar,kg,6.0,149.83,898.98
+2026-03-05,Karachi,Sugar,kg,6.0,149.98,899.8799999999999
+2026-03-11,Karachi,Sugar,kg,6.0,150.42,902.52
+2026-03-18,Karachi,Sugar,kg,6.0,150.42,902.52
+2026-03-26,Karachi,Sugar,kg,6.0,150.86,905.1600000000001
+2026-04-02,Karachi,Sugar,kg,6.0,150.86,905.1600000000001
+2026-04-09,Karachi,Sugar,kg,6.0,151.77,910.6200000000001
+2026-04-16,Karachi,Sugar,kg,6.0,151.48,908.8799999999999
+2026-04-23,Karachi,Sugar,kg,6.0,151.03,906.1800000000001
+2026-04-30,Karachi,Sugar,kg,6.0,151.03,906.1800000000001
+2026-05-07,Karachi,Sugar,kg,6.0,150.88,905.28
+2026-05-14,Karachi,Sugar,kg,6.0,151.02,906.1200000000001
+2026-05-21,Karachi,Sugar,kg,6.0,151.02,906.1200000000001
+2026-06-04,Karachi,Sugar,kg,6.0,151.33,907.98
+2026-06-11,Karachi,Sugar,kg,6.0,151.33,907.98
+2026-06-18,Karachi,Sugar,kg,6.0,151.33,907.98
+2026-07-02,Karachi,Sugar,kg,6.0,151.04,906.24
+2025-10-23,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-10-30,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-11-06,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-11-13,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-11-20,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-11-27,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-12-04,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-12-11,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-12-18,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2025-12-24,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-01-01,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-01-08,Lahore,Wheat Flour,kg,60.0,91.82849999999999,5509.709999999999
+2026-01-15,Lahore,Wheat Flour,kg,60.0,91.82849999999999,5509.709999999999
+2026-01-22,Lahore,Wheat Flour,kg,60.0,91.82849999999999,5509.709999999999
+2026-01-29,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-02-04,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-02-12,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-02-19,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-02-26,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-03-05,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-03-11,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-03-18,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-03-26,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-04-02,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-04-09,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-04-16,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-04-23,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-04-30,Lahore,Wheat Flour,kg,60.0,90.5,5430.0
+2026-05-07,Lahore,Wheat Flour,kg,60.0,102.97,6178.2
+2026-05-14,Lahore,Wheat Flour,kg,60.0,105.28150000000001,6316.89
+2026-05-21,Lahore,Wheat Flour,kg,60.0,110.35350000000001,6621.210000000001
+2026-06-04,Lahore,Wheat Flour,kg,60.0,110.35350000000001,6621.210000000001
+2026-06-11,Lahore,Wheat Flour,kg,60.0,110.35350000000001,6621.210000000001
+2026-06-18,Lahore,Wheat Flour,kg,60.0,110.35350000000001,6621.210000000001
+2026-07-02,Lahore,Wheat Flour,kg,60.0,110.35350000000001,6621.210000000001
+2025-10-23,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-10-30,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-11-06,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-11-13,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-11-20,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-11-27,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-12-04,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-12-11,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-12-18,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2025-12-24,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2026-01-01,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2026-01-08,Lahore,Rice Basmati (Broken),kg,6.0,210.37,1262.22
+2026-01-15,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-01-22,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-01-29,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-02-04,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-02-12,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-02-19,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-02-26,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-03-05,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-03-11,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-03-18,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-03-26,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-04-02,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-04-09,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-04-16,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-04-23,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-04-30,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-05-07,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-05-14,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-05-21,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-06-04,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-06-11,Lahore,Rice Basmati (Broken),kg,6.0,215.37,1292.22
+2026-06-18,Lahore,Rice Basmati (Broken),kg,6.0,218.46,1310.76
+2026-07-02,Lahore,Rice Basmati (Broken),kg,6.0,218.46,1310.76
+2025-10-23,Lahore,Chicken (Live Broiler),kg,4.0,293.0,1172.0
+2025-10-30,Lahore,Chicken (Live Broiler),kg,4.0,298.0,1192.0
+2025-11-06,Lahore,Chicken (Live Broiler),kg,4.0,303.0,1212.0
+2025-11-13,Lahore,Chicken (Live Broiler),kg,4.0,363.0,1452.0
+2025-11-20,Lahore,Chicken (Live Broiler),kg,4.0,343.0,1372.0
+2025-11-27,Lahore,Chicken (Live Broiler),kg,4.0,338.0,1352.0
+2025-12-04,Lahore,Chicken (Live Broiler),kg,4.0,318.0,1272.0
+2025-12-11,Lahore,Chicken (Live Broiler),kg,4.0,333.0,1332.0
+2025-12-18,Lahore,Chicken (Live Broiler),kg,4.0,358.0,1432.0
+2025-12-24,Lahore,Chicken (Live Broiler),kg,4.0,388.0,1552.0
+2026-01-01,Lahore,Chicken (Live Broiler),kg,4.0,408.0,1632.0
+2026-01-08,Lahore,Chicken (Live Broiler),kg,4.0,411.14,1644.56
+2026-01-15,Lahore,Chicken (Live Broiler),kg,4.0,422.42,1689.68
+2026-01-22,Lahore,Chicken (Live Broiler),kg,4.0,358.0,1432.0
+2026-01-29,Lahore,Chicken (Live Broiler),kg,4.0,368.0,1472.0
+2026-02-04,Lahore,Chicken (Live Broiler),kg,4.0,368.0,1472.0
+2026-02-12,Lahore,Chicken (Live Broiler),kg,4.0,333.0,1332.0
+2026-02-19,Lahore,Chicken (Live Broiler),kg,4.0,343.0,1372.0
+2026-02-26,Lahore,Chicken (Live Broiler),kg,4.0,313.0,1252.0
+2026-03-05,Lahore,Chicken (Live Broiler),kg,4.0,345.33,1381.32
+2026-03-11,Lahore,Chicken (Live Broiler),kg,4.0,348.0,1392.0
+2026-03-18,Lahore,Chicken (Live Broiler),kg,4.0,368.0,1472.0
+2026-03-26,Lahore,Chicken (Live Broiler),kg,4.0,378.0,1512.0
+2026-04-02,Lahore,Chicken (Live Broiler),kg,4.0,408.0,1632.0
+2026-04-09,Lahore,Chicken (Live Broiler),kg,4.0,411.0,1644.0
+2026-04-16,Lahore,Chicken (Live Broiler),kg,4.0,373.0,1492.0
+2026-04-23,Lahore,Chicken (Live Broiler),kg,4.0,378.0,1512.0
+2026-04-30,Lahore,Chicken (Live Broiler),kg,4.0,348.0,1392.0
+2026-05-07,Lahore,Chicken (Live Broiler),kg,4.0,383.0,1532.0
+2026-05-14,Lahore,Chicken (Live Broiler),kg,4.0,358.0,1432.0
+2026-05-21,Lahore,Chicken (Live Broiler),kg,4.0,328.0,1312.0
+2026-06-04,Lahore,Chicken (Live Broiler),kg,4.0,288.0,1152.0
+2026-06-11,Lahore,Chicken (Live Broiler),kg,4.0,273.0,1092.0
+2026-06-18,Lahore,Chicken (Live Broiler),kg,4.0,293.0,1172.0
+2026-07-02,Lahore,Chicken (Live Broiler),kg,4.0,298.0,1192.0
+2025-10-23,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-10-30,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-11-06,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-11-13,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-11-20,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-11-27,Lahore,Fresh Milk,litre,30.0,192.68,5780.400000000001
+2025-12-04,Lahore,Fresh Milk,litre,30.0,193.15,5794.5
+2025-12-11,Lahore,Fresh Milk,litre,30.0,193.15,5794.5
+2025-12-18,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2025-12-24,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-01-01,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-01-08,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-01-15,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-01-22,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-01-29,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-02-04,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-02-12,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-02-19,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-02-26,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-03-05,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-03-11,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-03-18,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-03-26,Lahore,Fresh Milk,litre,30.0,195.15,5854.5
+2026-04-02,Lahore,Fresh Milk,litre,30.0,199.0,5970.0
+2026-04-09,Lahore,Fresh Milk,litre,30.0,199.95,5998.5
+2026-04-16,Lahore,Fresh Milk,litre,30.0,199.95,5998.5
+2026-04-23,Lahore,Fresh Milk,litre,30.0,201.87,6056.1
+2026-04-30,Lahore,Fresh Milk,litre,30.0,201.87,6056.1
+2026-05-07,Lahore,Fresh Milk,litre,30.0,201.87,6056.1
+2026-05-14,Lahore,Fresh Milk,litre,30.0,201.87,6056.1
+2026-05-21,Lahore,Fresh Milk,litre,30.0,208.47,6254.1
+2026-06-04,Lahore,Fresh Milk,litre,30.0,208.47,6254.1
+2026-06-11,Lahore,Fresh Milk,litre,30.0,208.47,6254.1
+2026-06-18,Lahore,Fresh Milk,litre,30.0,212.32,6369.599999999999
+2026-07-02,Lahore,Fresh Milk,litre,30.0,212.32,6369.599999999999
+2025-10-23,Lahore,Eggs (Farm),dozen,2.0,327.0,654.0
+2025-10-30,Lahore,Eggs (Farm),dozen,2.0,336.0,672.0
+2025-11-06,Lahore,Eggs (Farm),dozen,2.0,342.0,684.0
+2025-11-13,Lahore,Eggs (Farm),dozen,2.0,344.0,688.0
+2025-11-20,Lahore,Eggs (Farm),dozen,2.0,344.0,688.0
+2025-11-27,Lahore,Eggs (Farm),dozen,2.0,343.0,686.0
+2025-12-04,Lahore,Eggs (Farm),dozen,2.0,353.0,706.0
+2025-12-11,Lahore,Eggs (Farm),dozen,2.0,353.0,706.0
+2025-12-18,Lahore,Eggs (Farm),dozen,2.0,361.0,722.0
+2025-12-24,Lahore,Eggs (Farm),dozen,2.0,363.0,726.0
+2026-01-01,Lahore,Eggs (Farm),dozen,2.0,331.0,662.0
+2026-01-08,Lahore,Eggs (Farm),dozen,2.0,320.0,640.0
+2026-01-15,Lahore,Eggs (Farm),dozen,2.0,330.0,660.0
+2026-01-22,Lahore,Eggs (Farm),dozen,2.0,337.0,674.0
+2026-01-29,Lahore,Eggs (Farm),dozen,2.0,337.0,674.0
+2026-02-04,Lahore,Eggs (Farm),dozen,2.0,323.0,646.0
+2026-02-12,Lahore,Eggs (Farm),dozen,2.0,250.0,500.0
+2026-02-19,Lahore,Eggs (Farm),dozen,2.0,236.0,472.0
+2026-02-26,Lahore,Eggs (Farm),dozen,2.0,236.0,472.0
+2026-03-05,Lahore,Eggs (Farm),dozen,2.0,200.0,400.0
+2026-03-11,Lahore,Eggs (Farm),dozen,2.0,200.0,400.0
+2026-03-18,Lahore,Eggs (Farm),dozen,2.0,205.0,410.0
+2026-03-26,Lahore,Eggs (Farm),dozen,2.0,216.0,432.0
+2026-04-02,Lahore,Eggs (Farm),dozen,2.0,228.0,456.0
+2026-04-09,Lahore,Eggs (Farm),dozen,2.0,237.0,474.0
+2026-04-16,Lahore,Eggs (Farm),dozen,2.0,241.0,482.0
+2026-04-23,Lahore,Eggs (Farm),dozen,2.0,246.0,492.0
+2026-04-30,Lahore,Eggs (Farm),dozen,2.0,246.0,492.0
+2026-05-07,Lahore,Eggs (Farm),dozen,2.0,246.0,492.0
+2026-05-14,Lahore,Eggs (Farm),dozen,2.0,230.0,460.0
+2026-05-21,Lahore,Eggs (Farm),dozen,2.0,236.0,472.0
+2026-06-04,Lahore,Eggs (Farm),dozen,2.0,239.0,478.0
+2026-06-11,Lahore,Eggs (Farm),dozen,2.0,200.0,400.0
+2026-06-18,Lahore,Eggs (Farm),dozen,2.0,208.0,416.0
+2026-07-02,Lahore,Eggs (Farm),dozen,2.0,227.0,454.0
+2025-10-23,Lahore,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-10-30,Lahore,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-11-06,Lahore,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-13,Lahore,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-20,Lahore,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-27,Lahore,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-04,Lahore,Cooking Oil (5L Tin),litre,4.0,613.542,2454.168
+2025-12-11,Lahore,Cooking Oil (5L Tin),litre,4.0,613.542,2454.168
+2025-12-18,Lahore,Cooking Oil (5L Tin),litre,4.0,613.542,2454.168
+2025-12-24,Lahore,Cooking Oil (5L Tin),litre,4.0,613.542,2454.168
+2026-01-01,Lahore,Cooking Oil (5L Tin),litre,4.0,613.542,2454.168
+2026-01-08,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-01-15,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-01-22,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-01-29,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-02-04,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-02-12,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-02-19,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-02-26,Lahore,Cooking Oil (5L Tin),litre,4.0,621.876,2487.504
+2026-03-05,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-11,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-18,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-26,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-02,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-09,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-16,Lahore,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-23,Lahore,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-04-30,Lahore,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-05-07,Lahore,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-05-14,Lahore,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-05-21,Lahore,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-04,Lahore,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-06-11,Lahore,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-06-18,Lahore,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2026-07-02,Lahore,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2025-10-23,Lahore,Pulse Masoor,kg,2.0,276.15,552.3
+2025-10-30,Lahore,Pulse Masoor,kg,2.0,276.15,552.3
+2025-11-06,Lahore,Pulse Masoor,kg,2.0,276.15,552.3
+2025-11-13,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-11-20,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-11-27,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-12-04,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-12-11,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-12-18,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2025-12-24,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-01-01,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-01-08,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-01-15,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-01-22,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-01-29,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-02-04,Lahore,Pulse Masoor,kg,2.0,275.19,550.38
+2026-02-12,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-02-19,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-02-26,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-03-05,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-03-11,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-03-18,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-03-26,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-04-02,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-04-09,Lahore,Pulse Masoor,kg,2.0,255.19,510.38
+2026-04-16,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-04-23,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-04-30,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-05-07,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-05-14,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-05-21,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-06-04,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-06-11,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-06-18,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2026-07-02,Lahore,Pulse Masoor,kg,2.0,245.19,490.38
+2025-10-23,Lahore,Pulse Gram (Chana),kg,2.0,265.19,530.38
+2025-10-30,Lahore,Pulse Gram (Chana),kg,2.0,259.93,519.86
+2025-11-06,Lahore,Pulse Gram (Chana),kg,2.0,256.63,513.26
+2025-11-13,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-11-20,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-11-27,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-12-04,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-12-11,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-12-18,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2025-12-24,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-01-01,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-01-08,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-01-15,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-01-22,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-01-29,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-02-04,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-02-12,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-02-19,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-02-26,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-03-05,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-03-11,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-03-18,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-03-26,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-04-02,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-04-09,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-04-16,Lahore,Pulse Gram (Chana),kg,2.0,247.32,494.64
+2026-04-23,Lahore,Pulse Gram (Chana),kg,2.0,241.41,482.82
+2026-04-30,Lahore,Pulse Gram (Chana),kg,2.0,241.41,482.82
+2026-05-07,Lahore,Pulse Gram (Chana),kg,2.0,241.41,482.82
+2026-05-14,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2026-05-21,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2026-06-04,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2026-06-11,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2026-06-18,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2026-07-02,Lahore,Pulse Gram (Chana),kg,2.0,233.53,467.06
+2025-10-23,Lahore,Potatoes,kg,6.0,76.91,461.46
+2025-10-30,Lahore,Potatoes,kg,6.0,77.29,463.74
+2025-11-06,Lahore,Potatoes,kg,6.0,77.29,463.74
+2025-11-13,Lahore,Potatoes,kg,6.0,92.42,554.52
+2025-11-20,Lahore,Potatoes,kg,6.0,90.46,542.76
+2025-11-27,Lahore,Potatoes,kg,6.0,88.81,532.86
+2025-12-04,Lahore,Potatoes,kg,6.0,76.51,459.06000000000006
+2025-12-11,Lahore,Potatoes,kg,6.0,66.99,401.93999999999994
+2025-12-18,Lahore,Potatoes,kg,6.0,69.48,416.88
+2025-12-24,Lahore,Potatoes,kg,6.0,55.26,331.56
+2026-01-01,Lahore,Potatoes,kg,6.0,46.18,277.08
+2026-01-08,Lahore,Potatoes,kg,6.0,46.18,277.08
+2026-01-15,Lahore,Potatoes,kg,6.0,46.18,277.08
+2026-01-22,Lahore,Potatoes,kg,6.0,46.18,277.08
+2026-01-29,Lahore,Potatoes,kg,6.0,37.12,222.71999999999997
+2026-02-04,Lahore,Potatoes,kg,6.0,37.12,222.71999999999997
+2026-02-12,Lahore,Potatoes,kg,6.0,37.12,222.71999999999997
+2026-02-19,Lahore,Potatoes,kg,6.0,37.12,222.71999999999997
+2026-02-26,Lahore,Potatoes,kg,6.0,32.73,196.38
+2026-03-05,Lahore,Potatoes,kg,6.0,32.25,193.5
+2026-03-11,Lahore,Potatoes,kg,6.0,32.25,193.5
+2026-03-18,Lahore,Potatoes,kg,6.0,32.25,193.5
+2026-03-26,Lahore,Potatoes,kg,6.0,32.25,193.5
+2026-04-02,Lahore,Potatoes,kg,6.0,32.25,193.5
+2026-04-09,Lahore,Potatoes,kg,6.0,32.73,196.38
+2026-04-16,Lahore,Potatoes,kg,6.0,34.57,207.42000000000002
+2026-04-23,Lahore,Potatoes,kg,6.0,34.57,207.42000000000002
+2026-04-30,Lahore,Potatoes,kg,6.0,34.57,207.42000000000002
+2026-05-07,Lahore,Potatoes,kg,6.0,38.44,230.64
+2026-05-14,Lahore,Potatoes,kg,6.0,38.44,230.64
+2026-05-21,Lahore,Potatoes,kg,6.0,38.44,230.64
+2026-06-04,Lahore,Potatoes,kg,6.0,41.05,246.29999999999998
+2026-06-11,Lahore,Potatoes,kg,6.0,41.05,246.29999999999998
+2026-06-18,Lahore,Potatoes,kg,6.0,47.55,285.29999999999995
+2026-07-02,Lahore,Potatoes,kg,6.0,51.29,307.74
+2025-10-23,Lahore,Onions,kg,6.0,106.39,638.34
+2025-10-30,Lahore,Onions,kg,6.0,193.68,1162.08
+2025-11-06,Lahore,Onions,kg,6.0,188.23,1129.3799999999999
+2025-11-13,Lahore,Onions,kg,6.0,170.26,1021.56
+2025-11-20,Lahore,Onions,kg,6.0,141.75,850.5
+2025-11-27,Lahore,Onions,kg,6.0,129.58,777.48
+2025-12-04,Lahore,Onions,kg,6.0,122.0,732.0
+2025-12-11,Lahore,Onions,kg,6.0,104.31,625.86
+2025-12-18,Lahore,Onions,kg,6.0,96.35,578.0999999999999
+2025-12-24,Lahore,Onions,kg,6.0,96.35,578.0999999999999
+2026-01-01,Lahore,Onions,kg,6.0,79.41,476.46
+2026-01-08,Lahore,Onions,kg,6.0,84.85,509.09999999999997
+2026-01-15,Lahore,Onions,kg,6.0,77.32,463.91999999999996
+2026-01-22,Lahore,Onions,kg,6.0,77.32,463.91999999999996
+2026-01-29,Lahore,Onions,kg,6.0,62.02,372.12
+2026-02-04,Lahore,Onions,kg,6.0,76.35,458.09999999999997
+2026-02-12,Lahore,Onions,kg,6.0,73.43,440.58000000000004
+2026-02-19,Lahore,Onions,kg,6.0,75.8,454.79999999999995
+2026-02-26,Lahore,Onions,kg,6.0,72.75,436.5
+2026-03-05,Lahore,Onions,kg,6.0,72.75,436.5
+2026-03-11,Lahore,Onions,kg,6.0,76.5,459.0
+2026-03-18,Lahore,Onions,kg,6.0,72.75,436.5
+2026-03-26,Lahore,Onions,kg,6.0,94.0,564.0
+2026-04-02,Lahore,Onions,kg,6.0,87.36,524.16
+2026-04-09,Lahore,Onions,kg,6.0,98.46,590.76
+2026-04-16,Lahore,Onions,kg,6.0,78.87,473.22
+2026-04-23,Lahore,Onions,kg,6.0,68.84,413.04
+2026-04-30,Lahore,Onions,kg,6.0,68.84,413.04
+2026-05-07,Lahore,Onions,kg,6.0,78.37,470.22
+2026-05-14,Lahore,Onions,kg,6.0,78.37,470.22
+2026-05-21,Lahore,Onions,kg,6.0,86.43,518.58
+2026-06-04,Lahore,Onions,kg,6.0,96.99,581.9399999999999
+2026-06-11,Lahore,Onions,kg,6.0,96.99,581.9399999999999
+2026-06-18,Lahore,Onions,kg,6.0,96.99,581.9399999999999
+2026-07-02,Lahore,Onions,kg,6.0,116.26,697.5600000000001
+2025-10-23,Lahore,Tomatoes,kg,4.0,370.6,1482.4
+2025-10-30,Lahore,Tomatoes,kg,4.0,216.26,865.04
+2025-11-06,Lahore,Tomatoes,kg,4.0,124.0,496.0
+2025-11-13,Lahore,Tomatoes,kg,4.0,122.63,490.52
+2025-11-20,Lahore,Tomatoes,kg,4.0,228.95,915.8
+2025-11-27,Lahore,Tomatoes,kg,4.0,152.05,608.2
+2025-12-04,Lahore,Tomatoes,kg,4.0,107.81,431.24
+2025-12-11,Lahore,Tomatoes,kg,4.0,86.88,347.52
+2025-12-18,Lahore,Tomatoes,kg,4.0,84.76,339.04
+2025-12-24,Lahore,Tomatoes,kg,4.0,67.41,269.64
+2026-01-01,Lahore,Tomatoes,kg,4.0,81.44,325.76
+2026-01-08,Lahore,Tomatoes,kg,4.0,78.31,313.24
+2026-01-15,Lahore,Tomatoes,kg,4.0,99.18,396.72
+2026-01-22,Lahore,Tomatoes,kg,4.0,109.74,438.96
+2026-01-29,Lahore,Tomatoes,kg,4.0,109.74,438.96
+2026-02-04,Lahore,Tomatoes,kg,4.0,119.76,479.04
+2026-02-12,Lahore,Tomatoes,kg,4.0,118.19,472.76
+2026-02-19,Lahore,Tomatoes,kg,4.0,107.62,430.48
+2026-02-26,Lahore,Tomatoes,kg,4.0,67.15,268.6
+2026-03-05,Lahore,Tomatoes,kg,4.0,67.15,268.6
+2026-03-11,Lahore,Tomatoes,kg,4.0,76.85,307.4
+2026-03-18,Lahore,Tomatoes,kg,4.0,76.85,307.4
+2026-03-26,Lahore,Tomatoes,kg,4.0,96.46,385.84
+2026-04-02,Lahore,Tomatoes,kg,4.0,96.46,385.84
+2026-04-09,Lahore,Tomatoes,kg,4.0,108.34,433.36
+2026-04-16,Lahore,Tomatoes,kg,4.0,107.85,431.4
+2026-04-23,Lahore,Tomatoes,kg,4.0,66.36,265.44
+2026-04-30,Lahore,Tomatoes,kg,4.0,58.09,232.36
+2026-05-07,Lahore,Tomatoes,kg,4.0,47.99,191.96
+2026-05-14,Lahore,Tomatoes,kg,4.0,49.58,198.32
+2026-05-21,Lahore,Tomatoes,kg,4.0,48.79,195.16
+2026-06-04,Lahore,Tomatoes,kg,4.0,48.79,195.16
+2026-06-11,Lahore,Tomatoes,kg,4.0,98.67,394.68
+2026-06-18,Lahore,Tomatoes,kg,4.0,147.04,588.16
+2026-07-02,Lahore,Tomatoes,kg,4.0,250.82,1003.28
+2025-10-23,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-10-30,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-11-06,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-11-13,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-11-20,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-11-27,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-12-04,Lahore,Sugar,kg,6.0,179.0,1074.0
+2025-12-11,Lahore,Sugar,kg,6.0,172.6,1035.6
+2025-12-18,Lahore,Sugar,kg,6.0,167.6,1005.5999999999999
+2025-12-24,Lahore,Sugar,kg,6.0,162.12,972.72
+2026-01-01,Lahore,Sugar,kg,6.0,162.12,972.72
+2026-01-08,Lahore,Sugar,kg,6.0,156.65,939.9000000000001
+2026-01-15,Lahore,Sugar,kg,6.0,156.65,939.9000000000001
+2026-01-22,Lahore,Sugar,kg,6.0,159.28,955.6800000000001
+2026-01-29,Lahore,Sugar,kg,6.0,159.28,955.6800000000001
+2026-02-04,Lahore,Sugar,kg,6.0,160.0,960.0
+2026-02-12,Lahore,Sugar,kg,6.0,160.0,960.0
+2026-02-19,Lahore,Sugar,kg,6.0,158.08,948.48
+2026-02-26,Lahore,Sugar,kg,6.0,153.79,922.74
+2026-03-05,Lahore,Sugar,kg,6.0,153.79,922.74
+2026-03-11,Lahore,Sugar,kg,6.0,153.79,922.74
+2026-03-18,Lahore,Sugar,kg,6.0,153.79,922.74
+2026-03-26,Lahore,Sugar,kg,6.0,152.6,915.5999999999999
+2026-04-02,Lahore,Sugar,kg,6.0,152.6,915.5999999999999
+2026-04-09,Lahore,Sugar,kg,6.0,151.65,909.9000000000001
+2026-04-16,Lahore,Sugar,kg,6.0,151.65,909.9000000000001
+2026-04-23,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-04-30,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-05-07,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-05-14,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-05-21,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-06-04,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-06-11,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-06-18,Lahore,Sugar,kg,6.0,150.0,900.0
+2026-07-02,Lahore,Sugar,kg,6.0,150.0,900.0
+2025-10-23,Peshawar,Wheat Flour,kg,60.0,134.6735,8080.41
+2025-10-30,Peshawar,Wheat Flour,kg,60.0,135.526,8131.56
+2025-11-06,Peshawar,Wheat Flour,kg,60.0,133.595,8015.7
+2025-11-13,Peshawar,Wheat Flour,kg,60.0,126.36099999999999,7581.66
+2025-11-20,Peshawar,Wheat Flour,kg,60.0,124.9835,7499.01
+2025-11-27,Peshawar,Wheat Flour,kg,60.0,122.48299999999999,7348.98
+2025-12-04,Peshawar,Wheat Flour,kg,60.0,124.9835,7499.01
+2025-12-11,Peshawar,Wheat Flour,kg,60.0,131.09449999999998,7865.669999999999
+2025-12-18,Peshawar,Wheat Flour,kg,60.0,130.81199999999998,7848.719999999999
+2025-12-24,Peshawar,Wheat Flour,kg,60.0,129.413,7764.780000000001
+2026-01-01,Peshawar,Wheat Flour,kg,60.0,137.22,8233.2
+2026-01-08,Peshawar,Wheat Flour,kg,60.0,141.3835,8483.01
+2026-01-15,Peshawar,Wheat Flour,kg,60.0,146.66199999999998,8799.72
+2026-01-22,Peshawar,Wheat Flour,kg,60.0,149.16199999999998,8949.72
+2026-01-29,Peshawar,Wheat Flour,kg,60.0,134.9135,8094.8099999999995
+2026-02-04,Peshawar,Wheat Flour,kg,60.0,133.5525,8013.150000000001
+2026-02-12,Peshawar,Wheat Flour,kg,60.0,132.132,7927.92
+2026-02-19,Peshawar,Wheat Flour,kg,60.0,131.6135,7896.8099999999995
+2026-02-26,Peshawar,Wheat Flour,kg,60.0,126.721,7603.26
+2026-03-05,Peshawar,Wheat Flour,kg,60.0,124.37899999999999,7462.74
+2026-03-11,Peshawar,Wheat Flour,kg,60.0,138.5955,8315.73
+2026-03-18,Peshawar,Wheat Flour,kg,60.0,134.1615,8049.69
+2026-03-26,Peshawar,Wheat Flour,kg,60.0,132.878,7972.679999999999
+2026-04-02,Peshawar,Wheat Flour,kg,60.0,131.6615,7899.69
+2026-04-09,Peshawar,Wheat Flour,kg,60.0,129.4025,7764.150000000001
+2026-04-16,Peshawar,Wheat Flour,kg,60.0,116.58250000000001,6994.950000000001
+2026-04-23,Peshawar,Wheat Flour,kg,60.0,115.809,6948.54
+2026-04-30,Peshawar,Wheat Flour,kg,60.0,116.1045,6966.27
+2026-05-07,Peshawar,Wheat Flour,kg,60.0,121.099,7265.9400000000005
+2026-05-14,Peshawar,Wheat Flour,kg,60.0,133.328,7999.68
+2026-05-21,Peshawar,Wheat Flour,kg,60.0,131.935,7916.1
+2026-06-04,Peshawar,Wheat Flour,kg,60.0,136.095,8165.7
+2026-06-11,Peshawar,Wheat Flour,kg,60.0,130.8225,7849.349999999999
+2026-06-18,Peshawar,Wheat Flour,kg,60.0,129.1615,7749.69
+2026-07-02,Peshawar,Wheat Flour,kg,60.0,134.699,8081.9400000000005
+2025-10-23,Peshawar,Rice Basmati (Broken),kg,6.0,233.29,1399.74
+2025-10-30,Peshawar,Rice Basmati (Broken),kg,6.0,233.29,1399.74
+2025-11-06,Peshawar,Rice Basmati (Broken),kg,6.0,224.29,1345.74
+2025-11-13,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-11-20,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-11-27,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-12-04,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-12-11,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-12-18,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2025-12-24,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-01-01,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-01-08,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-01-15,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-01-22,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-01-29,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-02-04,Peshawar,Rice Basmati (Broken),kg,6.0,222.13,1332.78
+2026-02-12,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-02-19,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-02-26,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-03-05,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-03-11,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-03-18,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-03-26,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-04-02,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-04-09,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-04-16,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-04-23,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-04-30,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-05-07,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-05-14,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-05-21,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-06-04,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-06-11,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-06-18,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2026-07-02,Peshawar,Rice Basmati (Broken),kg,6.0,222.18,1333.08
+2025-10-23,Peshawar,Chicken (Live Broiler),kg,4.0,315.0,1260.0
+2025-10-30,Peshawar,Chicken (Live Broiler),kg,4.0,328.3,1313.2
+2025-11-06,Peshawar,Chicken (Live Broiler),kg,4.0,325.0,1300.0
+2025-11-13,Peshawar,Chicken (Live Broiler),kg,4.0,395.0,1580.0
+2025-11-20,Peshawar,Chicken (Live Broiler),kg,4.0,360.0,1440.0
+2025-11-27,Peshawar,Chicken (Live Broiler),kg,4.0,370.0,1480.0
+2025-12-04,Peshawar,Chicken (Live Broiler),kg,4.0,345.0,1380.0
+2025-12-11,Peshawar,Chicken (Live Broiler),kg,4.0,360.0,1440.0
+2025-12-18,Peshawar,Chicken (Live Broiler),kg,4.0,385.0,1540.0
+2025-12-24,Peshawar,Chicken (Live Broiler),kg,4.0,415.0,1660.0
+2026-01-01,Peshawar,Chicken (Live Broiler),kg,4.0,440.0,1760.0
+2026-01-08,Peshawar,Chicken (Live Broiler),kg,4.0,450.0,1800.0
+2026-01-15,Peshawar,Chicken (Live Broiler),kg,4.0,450.0,1800.0
+2026-01-22,Peshawar,Chicken (Live Broiler),kg,4.0,375.0,1500.0
+2026-01-29,Peshawar,Chicken (Live Broiler),kg,4.0,395.0,1580.0
+2026-02-04,Peshawar,Chicken (Live Broiler),kg,4.0,385.0,1540.0
+2026-02-12,Peshawar,Chicken (Live Broiler),kg,4.0,360.0,1440.0
+2026-02-19,Peshawar,Chicken (Live Broiler),kg,4.0,380.0,1520.0
+2026-02-26,Peshawar,Chicken (Live Broiler),kg,4.0,335.0,1340.0
+2026-03-05,Peshawar,Chicken (Live Broiler),kg,4.0,360.0,1440.0
+2026-03-11,Peshawar,Chicken (Live Broiler),kg,4.0,365.0,1460.0
+2026-03-18,Peshawar,Chicken (Live Broiler),kg,4.0,390.0,1560.0
+2026-03-26,Peshawar,Chicken (Live Broiler),kg,4.0,430.0,1720.0
+2026-04-02,Peshawar,Chicken (Live Broiler),kg,4.0,450.0,1800.0
+2026-04-09,Peshawar,Chicken (Live Broiler),kg,4.0,450.0,1800.0
+2026-04-16,Peshawar,Chicken (Live Broiler),kg,4.0,410.0,1640.0
+2026-04-23,Peshawar,Chicken (Live Broiler),kg,4.0,425.0,1700.0
+2026-04-30,Peshawar,Chicken (Live Broiler),kg,4.0,390.0,1560.0
+2026-05-07,Peshawar,Chicken (Live Broiler),kg,4.0,430.0,1720.0
+2026-05-14,Peshawar,Chicken (Live Broiler),kg,4.0,400.0,1600.0
+2026-05-21,Peshawar,Chicken (Live Broiler),kg,4.0,350.0,1400.0
+2026-06-04,Peshawar,Chicken (Live Broiler),kg,4.0,325.0,1300.0
+2026-06-11,Peshawar,Chicken (Live Broiler),kg,4.0,300.0,1200.0
+2026-06-18,Peshawar,Chicken (Live Broiler),kg,4.0,325.0,1300.0
+2026-07-02,Peshawar,Chicken (Live Broiler),kg,4.0,335.0,1340.0
+2025-10-23,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-10-30,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-11-06,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-11-13,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-11-20,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-11-27,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-12-04,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-12-11,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-12-18,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2025-12-24,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-01-01,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-01-08,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-01-15,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-01-22,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-01-29,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-02-04,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-02-12,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-02-19,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-02-26,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-03-05,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-03-11,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-03-18,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-03-26,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-04-02,Peshawar,Fresh Milk,litre,30.0,241.59,7247.7
+2026-04-09,Peshawar,Fresh Milk,litre,30.0,243.79,7313.7
+2026-04-16,Peshawar,Fresh Milk,litre,30.0,243.79,7313.7
+2026-04-23,Peshawar,Fresh Milk,litre,30.0,243.79,7313.7
+2026-04-30,Peshawar,Fresh Milk,litre,30.0,243.79,7313.7
+2026-05-07,Peshawar,Fresh Milk,litre,30.0,246.01,7380.299999999999
+2026-05-14,Peshawar,Fresh Milk,litre,30.0,246.01,7380.299999999999
+2026-05-21,Peshawar,Fresh Milk,litre,30.0,246.01,7380.299999999999
+2026-06-04,Peshawar,Fresh Milk,litre,30.0,258.7,7761.0
+2026-06-11,Peshawar,Fresh Milk,litre,30.0,259.78,7793.4
+2026-06-18,Peshawar,Fresh Milk,litre,30.0,259.78,7793.4
+2026-07-02,Peshawar,Fresh Milk,litre,30.0,259.78,7793.4
+2025-10-23,Peshawar,Eggs (Farm),dozen,2.0,345.52,691.04
+2025-10-30,Peshawar,Eggs (Farm),dozen,2.0,355.52,711.04
+2025-11-06,Peshawar,Eggs (Farm),dozen,2.0,363.3,726.6
+2025-11-13,Peshawar,Eggs (Farm),dozen,2.0,363.3,726.6
+2025-11-20,Peshawar,Eggs (Farm),dozen,2.0,364.38,728.76
+2025-11-27,Peshawar,Eggs (Farm),dozen,2.0,353.3,706.6
+2025-12-04,Peshawar,Eggs (Farm),dozen,2.0,353.3,706.6
+2025-12-11,Peshawar,Eggs (Farm),dozen,2.0,353.3,706.6
+2025-12-18,Peshawar,Eggs (Farm),dozen,2.0,375.52,751.04
+2025-12-24,Peshawar,Eggs (Farm),dozen,2.0,373.24,746.48
+2026-01-01,Peshawar,Eggs (Farm),dozen,2.0,362.14,724.28
+2026-01-08,Peshawar,Eggs (Farm),dozen,2.0,355.52,711.04
+2026-01-15,Peshawar,Eggs (Farm),dozen,2.0,358.87,717.74
+2026-01-22,Peshawar,Eggs (Farm),dozen,2.0,366.64,733.28
+2026-01-29,Peshawar,Eggs (Farm),dozen,2.0,366.64,733.28
+2026-02-04,Peshawar,Eggs (Farm),dozen,2.0,355.52,711.04
+2026-02-12,Peshawar,Eggs (Farm),dozen,2.0,300.0,600.0
+2026-02-19,Peshawar,Eggs (Farm),dozen,2.0,284.33,568.66
+2026-02-26,Peshawar,Eggs (Farm),dozen,2.0,253.24,506.48
+2026-03-05,Peshawar,Eggs (Farm),dozen,2.0,240.0,480.0
+2026-03-11,Peshawar,Eggs (Farm),dozen,2.0,240.0,480.0
+2026-03-18,Peshawar,Eggs (Farm),dozen,2.0,240.0,480.0
+2026-03-26,Peshawar,Eggs (Farm),dozen,2.0,242.19,484.38
+2026-04-02,Peshawar,Eggs (Farm),dozen,2.0,244.39,488.78
+2026-04-09,Peshawar,Eggs (Farm),dozen,2.0,260.0,520.0
+2026-04-16,Peshawar,Eggs (Farm),dozen,2.0,258.87,517.74
+2026-04-23,Peshawar,Eggs (Farm),dozen,2.0,258.87,517.74
+2026-04-30,Peshawar,Eggs (Farm),dozen,2.0,258.87,517.74
+2026-05-07,Peshawar,Eggs (Farm),dozen,2.0,252.19,504.38
+2026-05-14,Peshawar,Eggs (Farm),dozen,2.0,247.74,495.48
+2026-05-21,Peshawar,Eggs (Farm),dozen,2.0,245.51,491.02
+2026-06-04,Peshawar,Eggs (Farm),dozen,2.0,242.04,484.08
+2026-06-11,Peshawar,Eggs (Farm),dozen,2.0,221.98,443.96
+2026-06-18,Peshawar,Eggs (Farm),dozen,2.0,235.45,470.9
+2026-07-02,Peshawar,Eggs (Farm),dozen,2.0,250.95,501.9
+2025-10-23,Peshawar,Cooking Oil (5L Tin),litre,4.0,570.0,2280.0
+2025-10-30,Peshawar,Cooking Oil (5L Tin),litre,4.0,577.9979999999999,2311.9919999999997
+2025-11-06,Peshawar,Cooking Oil (5L Tin),litre,4.0,577.9979999999999,2311.9919999999997
+2025-11-13,Peshawar,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-11-20,Peshawar,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-11-27,Peshawar,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-12-04,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2025-12-11,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2025-12-18,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2025-12-24,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-01-01,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-01-08,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-01-15,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-01-22,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-01-29,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-02-04,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-02-12,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-02-19,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-02-26,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.106,2416.424
+2026-03-05,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-11,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-18,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-26,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-02,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-09,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-16,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-23,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-30,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-07,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-14,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-21,Peshawar,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-06-04,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-11,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-18,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-07-02,Peshawar,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2025-10-23,Peshawar,Pulse Masoor,kg,2.0,285.51,571.02
+2025-10-30,Peshawar,Pulse Masoor,kg,2.0,285.51,571.02
+2025-11-06,Peshawar,Pulse Masoor,kg,2.0,284.4,568.8
+2025-11-13,Peshawar,Pulse Masoor,kg,2.0,284.4,568.8
+2025-11-20,Peshawar,Pulse Masoor,kg,2.0,284.4,568.8
+2025-11-27,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2025-12-04,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2025-12-11,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2025-12-18,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2025-12-24,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2026-01-01,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2026-01-08,Peshawar,Pulse Masoor,kg,2.0,283.29,566.58
+2026-01-15,Peshawar,Pulse Masoor,kg,2.0,282.19,564.38
+2026-01-22,Peshawar,Pulse Masoor,kg,2.0,282.19,564.38
+2026-01-29,Peshawar,Pulse Masoor,kg,2.0,282.19,564.38
+2026-02-04,Peshawar,Pulse Masoor,kg,2.0,272.11,544.22
+2026-02-12,Peshawar,Pulse Masoor,kg,2.0,250.96,501.92
+2026-02-19,Peshawar,Pulse Masoor,kg,2.0,250.96,501.92
+2026-02-26,Peshawar,Pulse Masoor,kg,2.0,250.96,501.92
+2026-03-05,Peshawar,Pulse Masoor,kg,2.0,250.96,501.92
+2026-03-11,Peshawar,Pulse Masoor,kg,2.0,249.82,499.64
+2026-03-18,Peshawar,Pulse Masoor,kg,2.0,249.82,499.64
+2026-03-26,Peshawar,Pulse Masoor,kg,2.0,249.82,499.64
+2026-04-02,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-04-09,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-04-16,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-04-23,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-04-30,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-05-07,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-05-14,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-05-21,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-06-04,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-06-11,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-06-18,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2026-07-02,Peshawar,Pulse Masoor,kg,2.0,246.53,493.06
+2025-10-23,Peshawar,Pulse Gram (Chana),kg,2.0,319.89,639.78
+2025-10-30,Peshawar,Pulse Gram (Chana),kg,2.0,310.99,621.98
+2025-11-06,Peshawar,Pulse Gram (Chana),kg,2.0,302.12,604.24
+2025-11-13,Peshawar,Pulse Gram (Chana),kg,2.0,297.71,595.42
+2025-11-20,Peshawar,Pulse Gram (Chana),kg,2.0,297.71,595.42
+2025-11-27,Peshawar,Pulse Gram (Chana),kg,2.0,296.55,593.1
+2025-12-04,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2025-12-11,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2025-12-18,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2025-12-24,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2026-01-01,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2026-01-08,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2026-01-15,Peshawar,Pulse Gram (Chana),kg,2.0,294.32,588.64
+2026-01-22,Peshawar,Pulse Gram (Chana),kg,2.0,288.8,577.6
+2026-01-29,Peshawar,Pulse Gram (Chana),kg,2.0,288.8,577.6
+2026-02-04,Peshawar,Pulse Gram (Chana),kg,2.0,279.88,559.76
+2026-02-12,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-02-19,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-02-26,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-03-05,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-03-11,Peshawar,Pulse Gram (Chana),kg,2.0,256.54,513.08
+2026-03-18,Peshawar,Pulse Gram (Chana),kg,2.0,256.54,513.08
+2026-03-26,Peshawar,Pulse Gram (Chana),kg,2.0,256.54,513.08
+2026-04-02,Peshawar,Pulse Gram (Chana),kg,2.0,256.54,513.08
+2026-04-09,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-04-16,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-04-23,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-04-30,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-05-07,Peshawar,Pulse Gram (Chana),kg,2.0,257.66,515.32
+2026-05-14,Peshawar,Pulse Gram (Chana),kg,2.0,256.49,512.98
+2026-05-21,Peshawar,Pulse Gram (Chana),kg,2.0,254.22,508.44
+2026-06-04,Peshawar,Pulse Gram (Chana),kg,2.0,254.22,508.44
+2026-06-11,Peshawar,Pulse Gram (Chana),kg,2.0,254.22,508.44
+2026-06-18,Peshawar,Pulse Gram (Chana),kg,2.0,254.22,508.44
+2026-07-02,Peshawar,Pulse Gram (Chana),kg,2.0,252.06,504.12
+2025-10-23,Peshawar,Potatoes,kg,6.0,93.22,559.3199999999999
+2025-10-30,Peshawar,Potatoes,kg,6.0,94.31,565.86
+2025-11-06,Peshawar,Potatoes,kg,6.0,94.31,565.86
+2025-11-13,Peshawar,Potatoes,kg,6.0,91.88,551.28
+2025-11-20,Peshawar,Potatoes,kg,6.0,87.43,524.58
+2025-11-27,Peshawar,Potatoes,kg,6.0,83.2,499.20000000000005
+2025-12-04,Peshawar,Potatoes,kg,6.0,69.52,417.12
+2025-12-11,Peshawar,Potatoes,kg,6.0,67.18,403.08000000000004
+2025-12-18,Peshawar,Potatoes,kg,6.0,64.51,387.06000000000006
+2025-12-24,Peshawar,Potatoes,kg,6.0,64.51,387.06000000000006
+2026-01-01,Peshawar,Potatoes,kg,6.0,54.22,325.32
+2026-01-08,Peshawar,Potatoes,kg,6.0,52.89,317.34000000000003
+2026-01-15,Peshawar,Potatoes,kg,6.0,52.89,317.34000000000003
+2026-01-22,Peshawar,Potatoes,kg,6.0,52.89,317.34000000000003
+2026-01-29,Peshawar,Potatoes,kg,6.0,51.6,309.6
+2026-02-04,Peshawar,Potatoes,kg,6.0,51.6,309.6
+2026-02-12,Peshawar,Potatoes,kg,6.0,51.6,309.6
+2026-02-19,Peshawar,Potatoes,kg,6.0,50.56,303.36
+2026-02-26,Peshawar,Potatoes,kg,6.0,46.42,278.52
+2026-03-05,Peshawar,Potatoes,kg,6.0,46.42,278.52
+2026-03-11,Peshawar,Potatoes,kg,6.0,46.42,278.52
+2026-03-18,Peshawar,Potatoes,kg,6.0,46.42,278.52
+2026-03-26,Peshawar,Potatoes,kg,6.0,56.46,338.76
+2026-04-02,Peshawar,Potatoes,kg,6.0,52.07,312.42
+2026-04-09,Peshawar,Potatoes,kg,6.0,47.58,285.48
+2026-04-16,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-04-23,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-04-30,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-05-07,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-05-14,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-05-21,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-06-04,Peshawar,Potatoes,kg,6.0,53.13,318.78000000000003
+2026-06-11,Peshawar,Potatoes,kg,6.0,48.78,292.68
+2026-06-18,Peshawar,Potatoes,kg,6.0,50.79,304.74
+2026-07-02,Peshawar,Potatoes,kg,6.0,54.22,325.32
+2025-10-23,Peshawar,Onions,kg,6.0,134.18,805.08
+2025-10-30,Peshawar,Onions,kg,6.0,205.39,1232.34
+2025-11-06,Peshawar,Onions,kg,6.0,202.12,1212.72
+2025-11-13,Peshawar,Onions,kg,6.0,187.56,1125.3600000000001
+2025-11-20,Peshawar,Onions,kg,6.0,156.59,939.54
+2025-11-27,Peshawar,Onions,kg,6.0,156.59,939.54
+2025-12-04,Peshawar,Onions,kg,6.0,126.41,758.46
+2025-12-11,Peshawar,Onions,kg,6.0,130.99,785.94
+2025-12-18,Peshawar,Onions,kg,6.0,128.68,772.08
+2025-12-24,Peshawar,Onions,kg,6.0,123.24,739.4399999999999
+2026-01-01,Peshawar,Onions,kg,6.0,100.0,600.0
+2026-01-08,Peshawar,Onions,kg,6.0,94.18,565.08
+2026-01-15,Peshawar,Onions,kg,6.0,94.18,565.08
+2026-01-22,Peshawar,Onions,kg,6.0,89.63,537.78
+2026-01-29,Peshawar,Onions,kg,6.0,89.63,537.78
+2026-02-04,Peshawar,Onions,kg,6.0,90.81,544.86
+2026-02-12,Peshawar,Onions,kg,6.0,90.81,544.86
+2026-02-19,Peshawar,Onions,kg,6.0,90.81,544.86
+2026-02-26,Peshawar,Onions,kg,6.0,84.3,505.79999999999995
+2026-03-05,Peshawar,Onions,kg,6.0,83.2,499.20000000000005
+2026-03-11,Peshawar,Onions,kg,6.0,86.53,519.1800000000001
+2026-03-18,Peshawar,Onions,kg,6.0,91.88,551.28
+2026-03-26,Peshawar,Onions,kg,6.0,96.42,578.52
+2026-04-02,Peshawar,Onions,kg,6.0,98.73,592.38
+2026-04-09,Peshawar,Onions,kg,6.0,104.23,625.38
+2026-04-16,Peshawar,Onions,kg,6.0,100.0,600.0
+2026-04-23,Peshawar,Onions,kg,6.0,95.43,572.58
+2026-04-30,Peshawar,Onions,kg,6.0,87.43,524.58
+2026-05-07,Peshawar,Onions,kg,6.0,81.05,486.29999999999995
+2026-05-14,Peshawar,Onions,kg,6.0,84.07,504.41999999999996
+2026-05-21,Peshawar,Onions,kg,6.0,84.07,504.41999999999996
+2026-06-04,Peshawar,Onions,kg,6.0,98.73,592.38
+2026-06-11,Peshawar,Onions,kg,6.0,97.69,586.14
+2026-06-18,Peshawar,Onions,kg,6.0,96.55,579.3
+2026-07-02,Peshawar,Onions,kg,6.0,104.02,624.12
+2025-10-23,Peshawar,Tomatoes,kg,4.0,342.1,1368.4
+2025-10-30,Peshawar,Tomatoes,kg,4.0,198.81,795.24
+2025-11-06,Peshawar,Tomatoes,kg,4.0,147.72,590.88
+2025-11-13,Peshawar,Tomatoes,kg,4.0,144.36,577.44
+2025-11-20,Peshawar,Tomatoes,kg,4.0,203.17,812.68
+2025-11-27,Peshawar,Tomatoes,kg,4.0,164.3,657.2
+2025-12-04,Peshawar,Tomatoes,kg,4.0,117.59,470.36
+2025-12-11,Peshawar,Tomatoes,kg,4.0,87.55,350.2
+2025-12-18,Peshawar,Tomatoes,kg,4.0,76.52,306.08
+2025-12-24,Peshawar,Tomatoes,kg,4.0,76.52,306.08
+2026-01-01,Peshawar,Tomatoes,kg,4.0,76.52,306.08
+2026-01-08,Peshawar,Tomatoes,kg,4.0,80.0,320.0
+2026-01-15,Peshawar,Tomatoes,kg,4.0,96.55,386.2
+2026-01-22,Peshawar,Tomatoes,kg,4.0,114.23,456.92
+2026-01-29,Peshawar,Tomatoes,kg,4.0,130.9,523.6
+2026-02-04,Peshawar,Tomatoes,kg,4.0,133.16,532.64
+2026-02-12,Peshawar,Tomatoes,kg,4.0,118.85,475.4
+2026-02-19,Peshawar,Tomatoes,kg,4.0,106.27,425.08
+2026-02-26,Peshawar,Tomatoes,kg,4.0,73.02,292.08
+2026-03-05,Peshawar,Tomatoes,kg,4.0,76.38,305.52
+2026-03-11,Peshawar,Tomatoes,kg,4.0,74.28,297.12
+2026-03-18,Peshawar,Tomatoes,kg,4.0,107.5,430.0
+2026-03-26,Peshawar,Tomatoes,kg,4.0,107.5,430.0
+2026-04-02,Peshawar,Tomatoes,kg,4.0,95.43,381.72
+2026-04-09,Peshawar,Tomatoes,kg,4.0,123.24,492.96
+2026-04-16,Peshawar,Tomatoes,kg,4.0,121.07,484.28
+2026-04-23,Peshawar,Tomatoes,kg,4.0,96.55,386.2
+2026-04-30,Peshawar,Tomatoes,kg,4.0,80.77,323.08
+2026-05-07,Peshawar,Tomatoes,kg,4.0,65.07,260.28
+2026-05-14,Peshawar,Tomatoes,kg,4.0,82.12,328.48
+2026-05-21,Peshawar,Tomatoes,kg,4.0,81.72,326.88
+2026-06-04,Peshawar,Tomatoes,kg,4.0,71.78,287.12
+2026-06-11,Peshawar,Tomatoes,kg,4.0,80.91,323.64
+2026-06-18,Peshawar,Tomatoes,kg,4.0,98.84,395.36
+2026-07-02,Peshawar,Tomatoes,kg,4.0,283.14,1132.56
+2025-10-23,Peshawar,Sugar,kg,6.0,205.5,1233.0
+2025-10-30,Peshawar,Sugar,kg,6.0,201.09,1206.54
+2025-11-06,Peshawar,Sugar,kg,6.0,193.28,1159.68
+2025-11-13,Peshawar,Sugar,kg,6.0,189.39,1136.34
+2025-11-20,Peshawar,Sugar,kg,6.0,192.18,1153.08
+2025-11-27,Peshawar,Sugar,kg,6.0,188.88,1133.28
+2025-12-04,Peshawar,Sugar,kg,6.0,182.13,1092.78
+2025-12-11,Peshawar,Sugar,kg,6.0,173.83,1042.98
+2025-12-18,Peshawar,Sugar,kg,6.0,167.2,1003.1999999999999
+2025-12-24,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-01-01,Peshawar,Sugar,kg,6.0,159.39,956.3399999999999
+2026-01-08,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-01-15,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-01-22,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-01-29,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-02-04,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-02-12,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-02-19,Peshawar,Sugar,kg,6.0,163.27,979.6200000000001
+2026-02-26,Peshawar,Sugar,kg,6.0,162.12,972.72
+2026-03-05,Peshawar,Sugar,kg,6.0,162.12,972.72
+2026-03-11,Peshawar,Sugar,kg,6.0,157.67,946.02
+2026-03-18,Peshawar,Sugar,kg,6.0,154.3,925.8000000000001
+2026-03-26,Peshawar,Sugar,kg,6.0,154.3,925.8000000000001
+2026-04-02,Peshawar,Sugar,kg,6.0,154.3,925.8000000000001
+2026-04-09,Peshawar,Sugar,kg,6.0,160.51,963.06
+2026-04-16,Peshawar,Sugar,kg,6.0,154.3,925.8000000000001
+2026-04-23,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-04-30,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-05-07,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-05-14,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-05-21,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-06-04,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-06-11,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-06-18,Peshawar,Sugar,kg,6.0,153.26,919.56
+2026-07-02,Peshawar,Sugar,kg,6.0,153.26,919.56
+2025-10-23,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-10-30,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-11-06,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-11-13,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-11-20,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-11-27,Quetta,Wheat Flour,kg,60.0,118.49949999999998,7109.969999999999
+2025-12-04,Quetta,Wheat Flour,kg,60.0,117.49949999999998,7049.969999999999
+2025-12-11,Quetta,Wheat Flour,kg,60.0,121.99949999999998,7319.969999999999
+2025-12-18,Quetta,Wheat Flour,kg,60.0,124.49949999999998,7469.969999999999
+2025-12-24,Quetta,Wheat Flour,kg,60.0,124.49949999999998,7469.969999999999
+2026-01-01,Quetta,Wheat Flour,kg,60.0,125.49949999999998,7529.969999999999
+2026-01-08,Quetta,Wheat Flour,kg,60.0,132.249,7934.94
+2026-01-15,Quetta,Wheat Flour,kg,60.0,132.249,7934.94
+2026-01-22,Quetta,Wheat Flour,kg,60.0,141.99949999999998,8519.97
+2026-01-29,Quetta,Wheat Flour,kg,60.0,141.99949999999998,8519.97
+2026-02-04,Quetta,Wheat Flour,kg,60.0,141.99949999999998,8519.97
+2026-02-12,Quetta,Wheat Flour,kg,60.0,137.749,8264.94
+2026-02-19,Quetta,Wheat Flour,kg,60.0,137.749,8264.94
+2026-02-26,Quetta,Wheat Flour,kg,60.0,136.249,8174.94
+2026-03-05,Quetta,Wheat Flour,kg,60.0,134.99949999999998,8099.969999999999
+2026-03-11,Quetta,Wheat Flour,kg,60.0,134.99949999999998,8099.969999999999
+2026-03-18,Quetta,Wheat Flour,kg,60.0,134.99949999999998,8099.969999999999
+2026-03-26,Quetta,Wheat Flour,kg,60.0,136.249,8174.94
+2026-04-02,Quetta,Wheat Flour,kg,60.0,129.99949999999998,7799.969999999999
+2026-04-09,Quetta,Wheat Flour,kg,60.0,127.49949999999998,7649.969999999999
+2026-04-16,Quetta,Wheat Flour,kg,60.0,119.997,7199.82
+2026-04-23,Quetta,Wheat Flour,kg,60.0,117.49949999999998,7049.969999999999
+2026-04-30,Quetta,Wheat Flour,kg,60.0,121.749,7304.94
+2026-05-07,Quetta,Wheat Flour,kg,60.0,123.249,7394.94
+2026-05-14,Quetta,Wheat Flour,kg,60.0,129.49949999999998,7769.969999999999
+2026-05-21,Quetta,Wheat Flour,kg,60.0,132.99949999999998,7979.969999999999
+2026-06-04,Quetta,Wheat Flour,kg,60.0,134.49949999999998,8069.969999999999
+2026-06-11,Quetta,Wheat Flour,kg,60.0,136.99949999999998,8219.97
+2026-06-18,Quetta,Wheat Flour,kg,60.0,134.49949999999998,8069.969999999999
+2026-07-02,Quetta,Wheat Flour,kg,60.0,138.9975,8339.85
+2025-10-23,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-10-30,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-11-06,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-11-13,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-11-20,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-11-27,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2025-12-04,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2025-12-11,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2025-12-18,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2025-12-24,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-01-01,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-01-08,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-01-15,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-01-22,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-01-29,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-02-04,Quetta,Rice Basmati (Broken),kg,6.0,309.93,1859.58
+2026-02-12,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-02-19,Quetta,Rice Basmati (Broken),kg,6.0,299.93,1799.58
+2026-02-26,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-03-05,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-03-11,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-03-18,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-03-26,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-04-02,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-04-09,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2026-04-16,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-04-23,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-04-30,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-05-07,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-05-14,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-05-21,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-06-04,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-06-11,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-06-18,Quetta,Rice Basmati (Broken),kg,6.0,279.93,1679.58
+2026-07-02,Quetta,Rice Basmati (Broken),kg,6.0,289.93,1739.58
+2025-10-23,Quetta,Chicken (Live Broiler),kg,4.0,352.43,1409.72
+2025-10-30,Quetta,Chicken (Live Broiler),kg,4.0,352.43,1409.72
+2025-11-06,Quetta,Chicken (Live Broiler),kg,4.0,332.43,1329.72
+2025-11-13,Quetta,Chicken (Live Broiler),kg,4.0,392.44,1569.76
+2025-11-20,Quetta,Chicken (Live Broiler),kg,4.0,382.44,1529.76
+2025-11-27,Quetta,Chicken (Live Broiler),kg,4.0,402.44,1609.76
+2025-12-04,Quetta,Chicken (Live Broiler),kg,4.0,362.43,1449.72
+2025-12-11,Quetta,Chicken (Live Broiler),kg,4.0,352.43,1409.72
+2025-12-18,Quetta,Chicken (Live Broiler),kg,4.0,444.9,1779.6
+2025-12-24,Quetta,Chicken (Live Broiler),kg,4.0,457.45,1829.8
+2026-01-01,Quetta,Chicken (Live Broiler),kg,4.0,427.44,1709.76
+2026-01-08,Quetta,Chicken (Live Broiler),kg,4.0,457.45,1829.8
+2026-01-15,Quetta,Chicken (Live Broiler),kg,4.0,462.45,1849.8
+2026-01-22,Quetta,Chicken (Live Broiler),kg,4.0,382.44,1529.76
+2026-01-29,Quetta,Chicken (Live Broiler),kg,4.0,412.44,1649.76
+2026-02-04,Quetta,Chicken (Live Broiler),kg,4.0,432.44,1729.76
+2026-02-12,Quetta,Chicken (Live Broiler),kg,4.0,372.44,1489.76
+2026-02-19,Quetta,Chicken (Live Broiler),kg,4.0,412.44,1649.76
+2026-02-26,Quetta,Chicken (Live Broiler),kg,4.0,382.44,1529.76
+2026-03-05,Quetta,Chicken (Live Broiler),kg,4.0,412.44,1649.76
+2026-03-11,Quetta,Chicken (Live Broiler),kg,4.0,422.44,1689.76
+2026-03-18,Quetta,Chicken (Live Broiler),kg,4.0,452.45,1809.8
+2026-03-26,Quetta,Chicken (Live Broiler),kg,4.0,497.45,1989.8
+2026-04-02,Quetta,Chicken (Live Broiler),kg,4.0,472.45,1889.8
+2026-04-09,Quetta,Chicken (Live Broiler),kg,4.0,492.45,1969.8
+2026-04-16,Quetta,Chicken (Live Broiler),kg,4.0,452.45,1809.8
+2026-04-23,Quetta,Chicken (Live Broiler),kg,4.0,432.44,1729.76
+2026-04-30,Quetta,Chicken (Live Broiler),kg,4.0,382.44,1529.76
+2026-05-07,Quetta,Chicken (Live Broiler),kg,4.0,442.45,1769.8
+2026-05-14,Quetta,Chicken (Live Broiler),kg,4.0,452.45,1809.8
+2026-05-21,Quetta,Chicken (Live Broiler),kg,4.0,412.44,1649.76
+2026-06-04,Quetta,Chicken (Live Broiler),kg,4.0,384.88,1539.52
+2026-06-11,Quetta,Chicken (Live Broiler),kg,4.0,412.44,1649.76
+2026-06-18,Quetta,Chicken (Live Broiler),kg,4.0,372.44,1489.76
+2026-07-02,Quetta,Chicken (Live Broiler),kg,4.0,352.43,1409.72
+2025-10-23,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-10-30,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-11-06,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-11-13,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-11-20,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-11-27,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-12-04,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-12-11,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-12-18,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2025-12-24,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-01-01,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-01-08,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-01-15,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-01-22,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-01-29,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-02-04,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-02-12,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-02-19,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-02-26,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-03-05,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-03-11,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-03-18,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-03-26,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-04-02,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-04-09,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-04-16,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-04-23,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-04-30,Quetta,Fresh Milk,litre,30.0,200.0,6000.0
+2026-05-07,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-05-14,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-05-21,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-06-04,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-06-11,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-06-18,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2026-07-02,Quetta,Fresh Milk,litre,30.0,220.0,6600.0
+2025-10-23,Quetta,Eggs (Farm),dozen,2.0,342.43,684.86
+2025-10-30,Quetta,Eggs (Farm),dozen,2.0,352.43,704.86
+2025-11-06,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-11-13,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-11-20,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-11-27,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-12-04,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-12-11,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2025-12-18,Quetta,Eggs (Farm),dozen,2.0,382.44,764.88
+2025-12-24,Quetta,Eggs (Farm),dozen,2.0,392.44,784.88
+2026-01-01,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2026-01-08,Quetta,Eggs (Farm),dozen,2.0,352.43,704.86
+2026-01-15,Quetta,Eggs (Farm),dozen,2.0,352.43,704.86
+2026-01-22,Quetta,Eggs (Farm),dozen,2.0,362.43,724.86
+2026-01-29,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2026-02-04,Quetta,Eggs (Farm),dozen,2.0,372.44,744.88
+2026-02-12,Quetta,Eggs (Farm),dozen,2.0,332.43,664.86
+2026-02-19,Quetta,Eggs (Farm),dozen,2.0,292.42,584.84
+2026-02-26,Quetta,Eggs (Farm),dozen,2.0,282.41,564.82
+2026-03-05,Quetta,Eggs (Farm),dozen,2.0,272.41,544.82
+2026-03-11,Quetta,Eggs (Farm),dozen,2.0,257.41,514.82
+2026-03-18,Quetta,Eggs (Farm),dozen,2.0,247.4,494.8
+2026-03-26,Quetta,Eggs (Farm),dozen,2.0,247.4,494.8
+2026-04-02,Quetta,Eggs (Farm),dozen,2.0,237.4,474.8
+2026-04-09,Quetta,Eggs (Farm),dozen,2.0,247.4,494.8
+2026-04-16,Quetta,Eggs (Farm),dozen,2.0,247.4,494.8
+2026-04-23,Quetta,Eggs (Farm),dozen,2.0,242.4,484.8
+2026-04-30,Quetta,Eggs (Farm),dozen,2.0,262.41,524.82
+2026-05-07,Quetta,Eggs (Farm),dozen,2.0,252.4,504.8
+2026-05-14,Quetta,Eggs (Farm),dozen,2.0,242.4,484.8
+2026-05-21,Quetta,Eggs (Farm),dozen,2.0,242.4,484.8
+2026-06-04,Quetta,Eggs (Farm),dozen,2.0,242.4,484.8
+2026-06-11,Quetta,Eggs (Farm),dozen,2.0,242.4,484.8
+2026-06-18,Quetta,Eggs (Farm),dozen,2.0,232.4,464.8
+2026-07-02,Quetta,Eggs (Farm),dozen,2.0,232.4,464.8
+2025-10-23,Quetta,Cooking Oil (5L Tin),litre,4.0,573.0,2292.0
+2025-10-30,Quetta,Cooking Oil (5L Tin),litre,4.0,580.0,2320.0
+2025-11-06,Quetta,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-13,Quetta,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-20,Quetta,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-11-27,Quetta,Cooking Oil (5L Tin),litre,4.0,589.0,2356.0
+2025-12-04,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2025-12-11,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2025-12-18,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2025-12-24,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2026-01-01,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2026-01-08,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2026-01-15,Quetta,Cooking Oil (5L Tin),litre,4.0,621.8,2487.2
+2026-01-22,Quetta,Cooking Oil (5L Tin),litre,4.0,618.75,2475.0
+2026-01-29,Quetta,Cooking Oil (5L Tin),litre,4.0,618.75,2475.0
+2026-02-04,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-12,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-19,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-02-26,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-05,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-11,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-18,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-03-26,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-02,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-09,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-16,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-23,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-04-30,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-07,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-14,Quetta,Cooking Oil (5L Tin),litre,4.0,594.0,2376.0
+2026-05-21,Quetta,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-04,Quetta,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-11,Quetta,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-06-18,Quetta,Cooking Oil (5L Tin),litre,4.0,604.0,2416.0
+2026-07-02,Quetta,Cooking Oil (5L Tin),litre,4.0,613.0,2452.0
+2025-10-23,Quetta,Pulse Masoor,kg,2.0,349.94,699.88
+2025-10-30,Quetta,Pulse Masoor,kg,2.0,329.94,659.88
+2025-11-06,Quetta,Pulse Masoor,kg,2.0,319.93,639.86
+2025-11-13,Quetta,Pulse Masoor,kg,2.0,319.93,639.86
+2025-11-20,Quetta,Pulse Masoor,kg,2.0,319.93,639.86
+2025-11-27,Quetta,Pulse Masoor,kg,2.0,309.93,619.86
+2025-12-04,Quetta,Pulse Masoor,kg,2.0,299.93,599.86
+2025-12-11,Quetta,Pulse Masoor,kg,2.0,299.93,599.86
+2025-12-18,Quetta,Pulse Masoor,kg,2.0,309.93,619.86
+2025-12-24,Quetta,Pulse Masoor,kg,2.0,299.93,599.86
+2026-01-01,Quetta,Pulse Masoor,kg,2.0,299.93,599.86
+2026-01-08,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-01-15,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-01-22,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-01-29,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-02-04,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-02-12,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-02-19,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-02-26,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-03-05,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-03-11,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-03-18,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-03-26,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-04-02,Quetta,Pulse Masoor,kg,2.0,269.92,539.84
+2026-04-09,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-04-16,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-04-23,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-04-30,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-05-07,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-05-14,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-05-21,Quetta,Pulse Masoor,kg,2.0,279.93,559.86
+2026-06-04,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-06-11,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-06-18,Quetta,Pulse Masoor,kg,2.0,289.93,579.86
+2026-07-02,Quetta,Pulse Masoor,kg,2.0,299.93,599.86
+2025-10-23,Quetta,Pulse Gram (Chana),kg,2.0,339.94,679.88
+2025-10-30,Quetta,Pulse Gram (Chana),kg,2.0,339.94,679.88
+2025-11-06,Quetta,Pulse Gram (Chana),kg,2.0,329.94,659.88
+2025-11-13,Quetta,Pulse Gram (Chana),kg,2.0,319.93,639.86
+2025-11-20,Quetta,Pulse Gram (Chana),kg,2.0,329.94,659.88
+2025-11-27,Quetta,Pulse Gram (Chana),kg,2.0,309.93,619.86
+2025-12-04,Quetta,Pulse Gram (Chana),kg,2.0,299.93,599.86
+2025-12-11,Quetta,Pulse Gram (Chana),kg,2.0,299.93,599.86
+2025-12-18,Quetta,Pulse Gram (Chana),kg,2.0,299.93,599.86
+2025-12-24,Quetta,Pulse Gram (Chana),kg,2.0,299.93,599.86
+2026-01-01,Quetta,Pulse Gram (Chana),kg,2.0,309.93,619.86
+2026-01-08,Quetta,Pulse Gram (Chana),kg,2.0,279.93,559.86
+2026-01-15,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-01-22,Quetta,Pulse Gram (Chana),kg,2.0,279.93,559.86
+2026-01-29,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-02-04,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-02-12,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-02-19,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-02-26,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-03-05,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-03-11,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-03-18,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-03-26,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-04-02,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-04-09,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-04-16,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-04-23,Quetta,Pulse Gram (Chana),kg,2.0,269.92,539.84
+2026-04-30,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-05-07,Quetta,Pulse Gram (Chana),kg,2.0,249.92,499.84
+2026-05-14,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-05-21,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-06-04,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-06-11,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-06-18,Quetta,Pulse Gram (Chana),kg,2.0,259.92,519.84
+2026-07-02,Quetta,Pulse Gram (Chana),kg,2.0,249.92,499.84
+2025-10-23,Quetta,Potatoes,kg,6.0,72.34,434.04
+2025-10-30,Quetta,Potatoes,kg,6.0,72.34,434.04
+2025-11-06,Quetta,Potatoes,kg,6.0,72.34,434.04
+2025-11-13,Quetta,Potatoes,kg,6.0,72.34,434.04
+2025-11-20,Quetta,Potatoes,kg,6.0,72.34,434.04
+2025-11-27,Quetta,Potatoes,kg,6.0,62.32,373.92
+2025-12-04,Quetta,Potatoes,kg,6.0,52.28,313.68
+2025-12-11,Quetta,Potatoes,kg,6.0,43.37,260.21999999999997
+2025-12-18,Quetta,Potatoes,kg,6.0,52.28,313.68
+2025-12-24,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-01-01,Quetta,Potatoes,kg,6.0,52.28,313.68
+2026-01-08,Quetta,Potatoes,kg,6.0,52.28,313.68
+2026-01-15,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-01-22,Quetta,Potatoes,kg,6.0,41.89,251.34
+2026-01-29,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-02-04,Quetta,Potatoes,kg,6.0,32.14,192.84
+2026-02-12,Quetta,Potatoes,kg,6.0,30.39,182.34
+2026-02-19,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-02-26,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-03-05,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-03-11,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-03-18,Quetta,Potatoes,kg,6.0,37.19,223.14
+2026-03-26,Quetta,Potatoes,kg,6.0,37.19,223.14
+2026-04-02,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-04-09,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-04-16,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-04-23,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-04-30,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-05-07,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-05-14,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-05-21,Quetta,Potatoes,kg,6.0,39.47,236.82
+2026-06-04,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-06-11,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-06-18,Quetta,Potatoes,kg,6.0,42.23,253.38
+2026-07-02,Quetta,Potatoes,kg,6.0,49.58,297.48
+2025-10-23,Quetta,Onions,kg,6.0,72.34,434.04
+2025-10-30,Quetta,Onions,kg,6.0,94.51,567.0600000000001
+2025-11-06,Quetta,Onions,kg,6.0,124.63,747.78
+2025-11-13,Quetta,Onions,kg,6.0,134.66,807.96
+2025-11-20,Quetta,Onions,kg,6.0,124.63,747.78
+2025-11-27,Quetta,Onions,kg,6.0,104.56,627.36
+2025-12-04,Quetta,Onions,kg,6.0,84.46,506.76
+2025-12-11,Quetta,Onions,kg,6.0,77.2,463.20000000000005
+2025-12-18,Quetta,Onions,kg,6.0,87.37,524.22
+2025-12-24,Quetta,Onions,kg,6.0,104.56,627.36
+2026-01-01,Quetta,Onions,kg,6.0,69.7,418.20000000000005
+2026-01-08,Quetta,Onions,kg,6.0,79.74,478.43999999999994
+2026-01-15,Quetta,Onions,kg,6.0,69.7,418.20000000000005
+2026-01-22,Quetta,Onions,kg,6.0,59.65,357.9
+2026-01-29,Quetta,Onions,kg,6.0,49.58,297.48
+2026-02-04,Quetta,Onions,kg,6.0,42.23,253.38
+2026-02-12,Quetta,Onions,kg,6.0,42.23,253.38
+2026-02-19,Quetta,Onions,kg,6.0,72.34,434.04
+2026-02-26,Quetta,Onions,kg,6.0,62.32,373.92
+2026-03-05,Quetta,Onions,kg,6.0,52.28,313.68
+2026-03-11,Quetta,Onions,kg,6.0,52.01,312.06
+2026-03-18,Quetta,Onions,kg,6.0,52.28,313.68
+2026-03-26,Quetta,Onions,kg,6.0,62.32,373.92
+2026-04-02,Quetta,Onions,kg,6.0,74.38,446.28
+2026-04-09,Quetta,Onions,kg,6.0,74.38,446.28
+2026-04-16,Quetta,Onions,kg,6.0,74.38,446.28
+2026-04-23,Quetta,Onions,kg,6.0,67.33,403.98
+2026-04-30,Quetta,Onions,kg,6.0,67.33,403.98
+2026-05-07,Quetta,Onions,kg,6.0,59.65,357.9
+2026-05-14,Quetta,Onions,kg,6.0,52.28,313.68
+2026-05-21,Quetta,Onions,kg,6.0,62.32,373.92
+2026-06-04,Quetta,Onions,kg,6.0,104.56,627.36
+2026-06-11,Quetta,Onions,kg,6.0,84.46,506.76
+2026-06-18,Quetta,Onions,kg,6.0,67.16,402.96
+2026-07-02,Quetta,Onions,kg,6.0,84.46,506.76
+2025-10-23,Quetta,Tomatoes,kg,4.0,234.8,939.2
+2025-10-30,Quetta,Tomatoes,kg,4.0,144.68,578.72
+2025-11-06,Quetta,Tomatoes,kg,4.0,84.46,337.84
+2025-11-13,Quetta,Tomatoes,kg,4.0,94.51,378.04
+2025-11-20,Quetta,Tomatoes,kg,4.0,124.63,498.52
+2025-11-27,Quetta,Tomatoes,kg,4.0,184.75,739.0
+2025-12-04,Quetta,Tomatoes,kg,4.0,94.51,378.04
+2025-12-11,Quetta,Tomatoes,kg,4.0,74.38,297.52
+2025-12-18,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2025-12-24,Quetta,Tomatoes,kg,4.0,62.32,249.28
+2026-01-01,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-01-08,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-01-15,Quetta,Tomatoes,kg,4.0,69.7,278.8
+2026-01-22,Quetta,Tomatoes,kg,4.0,79.74,318.96
+2026-01-29,Quetta,Tomatoes,kg,4.0,72.34,289.36
+2026-02-04,Quetta,Tomatoes,kg,4.0,82.36,329.44
+2026-02-12,Quetta,Tomatoes,kg,4.0,59.65,238.6
+2026-02-19,Quetta,Tomatoes,kg,4.0,104.56,418.24
+2026-02-26,Quetta,Tomatoes,kg,4.0,69.7,278.8
+2026-03-05,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-03-11,Quetta,Tomatoes,kg,4.0,42.23,168.92
+2026-03-18,Quetta,Tomatoes,kg,4.0,69.7,278.8
+2026-03-26,Quetta,Tomatoes,kg,4.0,59.65,238.6
+2026-04-02,Quetta,Tomatoes,kg,4.0,49.58,198.32
+2026-04-09,Quetta,Tomatoes,kg,4.0,54.15,216.6
+2026-04-16,Quetta,Tomatoes,kg,4.0,104.56,418.24
+2026-04-23,Quetta,Tomatoes,kg,4.0,42.23,168.92
+2026-04-30,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-05-07,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-05-14,Quetta,Tomatoes,kg,4.0,52.28,209.12
+2026-05-21,Quetta,Tomatoes,kg,4.0,62.32,249.28
+2026-06-04,Quetta,Tomatoes,kg,4.0,104.56,418.24
+2026-06-11,Quetta,Tomatoes,kg,4.0,134.66,538.64
+2026-06-18,Quetta,Tomatoes,kg,4.0,124.63,498.52
+2026-07-02,Quetta,Tomatoes,kg,4.0,254.82,1019.28
+2025-10-23,Quetta,Sugar,kg,6.0,188.5,1131.0
+2025-10-30,Quetta,Sugar,kg,6.0,194.5,1167.0
+2025-11-06,Quetta,Sugar,kg,6.0,207.5,1245.0
+2025-11-13,Quetta,Sugar,kg,6.0,226.49,1358.94
+2025-11-20,Quetta,Sugar,kg,6.0,212.5,1275.0
+2025-11-27,Quetta,Sugar,kg,6.0,214.5,1287.0
+2025-12-04,Quetta,Sugar,kg,6.0,210.5,1263.0
+2025-12-11,Quetta,Sugar,kg,6.0,204.0,1224.0
+2025-12-18,Quetta,Sugar,kg,6.0,196.66,1179.96
+2025-12-24,Quetta,Sugar,kg,6.0,188.49,1130.94
+2026-01-01,Quetta,Sugar,kg,6.0,182.0,1092.0
+2026-01-08,Quetta,Sugar,kg,6.0,179.0,1074.0
+2026-01-15,Quetta,Sugar,kg,6.0,177.0,1062.0
+2026-01-22,Quetta,Sugar,kg,6.0,175.0,1050.0
+2026-01-29,Quetta,Sugar,kg,6.0,183.49,1100.94
+2026-02-04,Quetta,Sugar,kg,6.0,188.49,1130.94
+2026-02-12,Quetta,Sugar,kg,6.0,169.5,1017.0
+2026-02-19,Quetta,Sugar,kg,6.0,164.49,986.94
+2026-02-26,Quetta,Sugar,kg,6.0,160.49,962.94
+2026-03-05,Quetta,Sugar,kg,6.0,157.49,944.94
+2026-03-11,Quetta,Sugar,kg,6.0,154.5,927.0
+2026-03-18,Quetta,Sugar,kg,6.0,156.5,939.0
+2026-03-26,Quetta,Sugar,kg,6.0,157.49,944.94
+2026-04-02,Quetta,Sugar,kg,6.0,153.99,923.94
+2026-04-09,Quetta,Sugar,kg,6.0,151.49,908.94
+2026-04-16,Quetta,Sugar,kg,6.0,151.49,908.94
+2026-04-23,Quetta,Sugar,kg,6.0,151.49,908.94
+2026-04-30,Quetta,Sugar,kg,6.0,151.49,908.94
+2026-05-07,Quetta,Sugar,kg,6.0,149.5,897.0
+2026-05-14,Quetta,Sugar,kg,6.0,154.99,929.94
+2026-05-21,Quetta,Sugar,kg,6.0,152.99,917.94
+2026-06-04,Quetta,Sugar,kg,6.0,152.99,917.94
+2026-06-11,Quetta,Sugar,kg,6.0,152.99,917.94
+2026-06-18,Quetta,Sugar,kg,6.0,152.99,917.94
+2026-07-02,Quetta,Sugar,kg,6.0,151.49,908.94
